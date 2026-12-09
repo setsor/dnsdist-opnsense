@@ -1,0 +1,56 @@
+{
+  "limitations": [
+    "Reference comparison covers seven captured recipe files, not the complete installed ports tree.",
+    "The 344 baseline distfiles were verified on the development VM against distinfo; the captured distinfo matches the upstream reference.",
+    "The full original make.conf and all ports framework files are not included. Framework file hashes are recorded separately.",
+    "The G9 manifest pins crate source files to upstream Git blobs; earlier cumulative changes include local adaptations. This record is not a comprehensive third-party licensing or vulnerability audit."
+  ],
+  "local_recipe_comparison": {
+    "Makefile": {
+      "comparison": "LOCAL_MODIFICATION",
+      "local_git_blob_sha1": "ad378d70c2451748ac7ce1f820a17dd453abc0c7",
+      "local_sha256": "9e54821cb21e0060b06800483fc98179f12117f5f5edd65a7e18642f493b0c4e",
+      "reference_git_blob_sha1": "4f7e3b727fd209067ef3faa7bcf3d1edc3a87e63"
+    },
+    "Makefile.crates": {
+      "comparison": "IDENTICAL",
+      "local_git_blob_sha1": "6b8071ba87ac7266b2a315a22de252ac6d5e2cfa",
+      "local_sha256": "276833f4436b3ce4a2de33e9908fc015e9327c78d501a5c73cb9f99de1fe08c6",
+      "reference_git_blob_sha1": "6b8071ba87ac7266b2a315a22de252ac6d5e2cfa"
+    },
+    "distinfo": {
+      "comparison": "IDENTICAL",
+      "local_git_blob_sha1": "b74890c7746022d8c40af997688876b12c227264",
+      "local_sha256": "04a87c63c25d70016da5ea1c5695a462b02ebc98f4d9e3c24bb86f80fc2958f5",
+      "reference_git_blob_sha1": "b74890c7746022d8c40af997688876b12c227264"
+    },
+    "files/patch-cargo-crates_boring-sys-4.17.0_deps_boringssl_src_include_openssl_base.h": {
+      "comparison": "IDENTICAL",
+      "local_git_blob_sha1": "2fd2d3d15cccff589628b6ea78dc62f1ea693810",
+      "local_sha256": "c07c13d3313ba716d0231c9ebdc4a4f38586fab86b5248a56a1148d08900ad7c",
+      "reference_git_blob_sha1": "2fd2d3d15cccff589628b6ea78dc62f1ea693810"
+    },
+    "files/patch-quiche_src_build.rs": {
+      "comparison": "LOCAL_ADDITION_NOT_IN_REFERENCE",
+      "local_git_blob_sha1": "049d5846d2869bc78246926940c654591398b12c",
+      "local_sha256": "a1e51e2362642a6c63b78cb8b870276defc831db92ad1f2c56218ad0b57691fa",
+      "reference_git_blob_sha1": null
+    },
+    "files/patch-quiche_src_crypto_boringssl.rs": {
+      "comparison": "LOCAL_ADDITION_NOT_IN_REFERENCE",
+      "local_git_blob_sha1": "382bf25f817bb3c6edb9886ae06362a826f30d61",
+      "local_sha256": "c4204828ba9612e68a22e68ec1106781b27977830d37e7ea6e25aaefcc0bf400",
+      "reference_git_blob_sha1": null
+    },
+    "pkg-descr": {
+      "comparison": "IDENTICAL",
+      "local_git_blob_sha1": "0fef6c887f2b72d49ac93049c10a83f7dbda600c",
+      "local_sha256": "078dd2dff5eee69975348a466a5785894af26c97c0b456b5430be4c56ee0ca22",
+      "reference_git_blob_sha1": "0fef6c887f2b72d49ac93049c10a83f7dbda600c"
+    }
+  },
+  "reference_commit": "9c878207a17b625280c64e85350e563e9a18cf48",
+  "reference_repository": "https://github.com/freebsd/freebsd-ports",
+  "upstream_boringssl": "https://github.com/google/boringssl/tree/e1d6cd95a",
+  "upstream_quiche": "https://github.com/cloudflare/quiche/tree/0.24.5"
+}

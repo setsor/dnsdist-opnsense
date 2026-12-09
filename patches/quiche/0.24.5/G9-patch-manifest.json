@@ -1,0 +1,99 @@
+[
+  {
+    "path": "cargo-crates/futures-timer-3.0.3/Cargo.toml",
+    "pre_sha256": "3a4533c97eb6b9330e0cc31e52f1ad7a3f3fb1987b2b25d518f3a0e8917b1f32",
+    "post_sha256": "03998c8ac2103b3139b7893d0ce2da50c8f1b6207248ddbe0b89f0feca871984",
+    "upstream_git_blob": null
+  },
+  {
+    "path": "cargo-crates/futures-timer-3.0.3/src/native/atomic_waker.rs",
+    "pre_sha256": "d1a7fddc319962dea581623f8dc79e722f3680245363b9e52f6ad1de7dabf41c",
+    "post_sha256": "3efcbaab8d375506b3aa8bf7d21bc8818168e5583f8e8fcc77af048318b6639a",
+    "upstream_git_blob": "bc0432d0e8139a565b76b244fe8b1cc49fd040c0"
+  },
+  {
+    "path": "cargo-crates/futures-util-0.3.31/src/fns.rs",
+    "pre_sha256": "f8e396128791169098a38a82c3c28aaa6dd5d40718635f7cc30b59b32f7110b8",
+    "post_sha256": "330849727b9e82c92bbe47e70c4906c93a5fbd7c6f9f23a7b4f2942b557ed6e8",
+    "upstream_git_blob": "37ee03e6df0c9d5fbd4770f86ed66b16e998e14e"
+  },
+  {
+    "path": "cargo-crates/futures-util-0.3.31/src/stream/stream/flatten_unordered.rs",
+    "pre_sha256": "482c3dfa9034a665fbded6079c2ae280e4e42dd8221aca0f235541a9d715ce22",
+    "post_sha256": "93b3b4d68fd84646dfae2d9984a3a2547e92f501a0c2e31a11b1c8b2a8c449ab",
+    "upstream_git_blob": "c79edbd213ee635de1fe383aa9c0e72915a86488"
+  },
+  {
+    "path": "cargo-crates/relative-path-1.9.3/src/lib.rs",
+    "pre_sha256": "e6d5bb7cb8f99ba35490b000ef9a122824e6373b362734d471849caebb08cfe8",
+    "post_sha256": "a8c657fcc4ec7308662f2a4162537737b98af4b98a20a0a21bf977d07cb124e6",
+    "upstream_git_blob": "5decb0f0e241e6c798b065563e9ca4874e698a80"
+  },
+  {
+    "path": "cargo-crates/semver-1.0.26/src/identifier.rs",
+    "pre_sha256": "d23055fd18623ef4b81b2a3d5df7a9efaf28d9c3b3fb73aa8dc2ff8611876508",
+    "post_sha256": "e33229e11c4982eb52e1d34febe4e00d216f4fdbb6e4a37720b3bc65e2a51134",
+    "upstream_git_blob": "4cc387bc69c93903d8ae478de3601b4a32487586"
+  },
+  {
+    "path": "cargo-crates/toml_edit-0.22.27/src/inline_table.rs",
+    "pre_sha256": "6521f9a5d13017a837c21daa2ee2e58343ca42c35b49f55c959c868343b327d0",
+    "post_sha256": "98e5b49e35430923730c0431e4391c8d20875803080607fc7a144cfea7752059",
+    "upstream_git_blob": "b321b2a0a412058b682bae1c5d92adbb2c472e4a"
+  },
+  {
+    "path": "cargo-crates/toml_edit-0.22.27/src/key.rs",
+    "pre_sha256": "fc53af40a170a1d79b0ea3e6c3b76baf697ef7729180494b380d0631c0a73599",
+    "post_sha256": "cd1556e1a0d369ef847475de76cd131cdaa12c2f5854bd555f2a90b1923a30c5",
+    "upstream_git_blob": "dc36943afb2beaa77eba672fcaca23a1d3f08a14"
+  },
+  {
+    "path": "cargo-crates/toml_edit-0.22.27/src/raw_string.rs",
+    "pre_sha256": "d3869ee889c63af75b2143ccd0165417c784d582694bf76d617f16649f752d9f",
+    "post_sha256": "f8eb0e3f46633d0b9fc9fd6c0d6c9ddeef296d1b8db30880d5ad7df848cb45b2",
+    "upstream_git_blob": "f3419b227b9d01c5ef0e7029bc294d40e93bcf58"
+  },
+  {
+    "path": "cargo-crates/toml_edit-0.22.27/src/repr.rs",
+    "pre_sha256": "19665850aa069880ce62f4466ee44bc15940ed47ab0d2f69b6c02cbaa0773d95",
+    "post_sha256": "4cb8548c18b3c2589231c11da85d0b19b74835e34df962f6801b205086cb9fc1",
+    "upstream_git_blob": "76a1d25c9dcc19d6a094ae36ed733b375d234607"
+  },
+  {
+    "path": "cargo-crates/toml_edit-0.22.27/src/table.rs",
+    "pre_sha256": "fde5982aa69897e481b68992d8aeaaf817cdbee8983d34cbdefc259770d6e798",
+    "post_sha256": "bd5f6a3f3ba2a5880714eb30baa232b99f88c914b08f21126373674b8563e6ad",
+    "upstream_git_blob": "7ab9d31c33f289aaaffe459a34865b3a66dd6d61"
+  },
+  {
+    "path": "cargo-crates/toml_edit-0.22.27/src/value.rs",
+    "pre_sha256": "4e31a06b1a8f532b5ffefc999f66c4872cd864cb0ae896c2fadd73a590157f7d",
+    "post_sha256": "7ec36fac7b192d8523a08b041c6efc32663f0a8180a0944f745673306fefbef6",
+    "upstream_git_blob": "c62b1300fdcefda5a1f5ebb8adbfb31725c25321"
+  },
+  {
+    "path": "cargo-crates/semver-1.0.26/.cargo-checksum.json",
+    "pre_sha256": "f9aa4becdfbddfae9edc391ebf57b7e1ae9a4b4b335ac7d9ae33ee45aa3030bc",
+    "post_sha256": "f2ca4f0c1805f7a026597d5d007a841fd3d270110ee181aed957407b1a982962"
+  },
+  {
+    "path": "cargo-crates/relative-path-1.9.3/.cargo-checksum.json",
+    "pre_sha256": "2dfe1bb4b84cd8e1e56d01691a62a1c867a65e4e13532307be0759aba200e107",
+    "post_sha256": "7f8eca5471563272078215ffc6aaea34e15aed979c1ff87b8d84271df4d853ce"
+  },
+  {
+    "path": "cargo-crates/toml_edit-0.22.27/.cargo-checksum.json",
+    "pre_sha256": "71cdf6a7e3301020cb51c66407c42c0f6a8a14fee7d1538f06e57ed779c5f52b",
+    "post_sha256": "d4240312229c4a19e7f2075d00f4e744ba80f3bf56f43376002218b9d7fb2da0"
+  },
+  {
+    "path": "cargo-crates/futures-util-0.3.31/.cargo-checksum.json",
+    "pre_sha256": "4eb7fc8a1e0a642d650daf02f25ef56c9315cfa15e285ea551ef7c06fb30ca7a",
+    "post_sha256": "a02c86ff715e2942b690b120d39dfc20f8eff94b1d99d923cb5ea1e4ce127273"
+  },
+  {
+    "path": "cargo-crates/futures-timer-3.0.3/.cargo-checksum.json",
+    "pre_sha256": "443831611aa4111012d579d52aa2319f833daed1c5ae8395cd91763e68762ba5",
+    "post_sha256": "a387e0a6024fb3780d29bf530b0306acf45e8292f9f22f7666b067762f428889"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "baseline_tree_sha256": "73e2998ac492af72d9ba43b96321edd5321e9f10f99b40f2f80b1a920ee08617",
+  "boringssl_sha256": {
+    "release/build/quiche-d287ee4b5ff75442/out/build/crypto/libcrypto.a": "e34a9eeecefd2746d13a611231095c838b62cfdc249feac685eb6c49848f9801",
+    "release/build/quiche-d287ee4b5ff75442/out/build/libcrypto.a": "e34a9eeecefd2746d13a611231095c838b62cfdc249feac685eb6c49848f9801",
+    "release/build/quiche-d287ee4b5ff75442/out/build/libssl.a": "6b32b6c5dc33ff1cf9123cadb243199cf50bd589764bb17884e00a4672f1f2fd",
+    "release/build/quiche-d287ee4b5ff75442/out/build/ssl/libssl.a": "6b32b6c5dc33ff1cf9123cadb243199cf50bd589764bb17884e00a4672f1f2fd"
+  },
+  "c_abi_symbols": 168,
+  "candidate_tree_sha256": "491dced766266a3e8afa0530104855770461c5d1b318dbde688834fb0f6ee96b",
+  "compiler_warnings": {
+    "probe_host": 0,
+    "probe_target": 0,
+    "release": 0,
+    "test": 0
+  },
+  "date": "2026-12-09",
+  "dependency_probes": 6,
+  "dnsdist_reference": {
+    "B08_package_sha256": "97b3a49b030c1728aeafba84ad3b9f527b6ef4d9db85490fdce58b8302f75ec7",
+    "B14_integration": "pending",
+    "version": "2.1.4"
+  },
+  "github_expected_parent": "f2996c696135d7b4d663776869a205ab61ceba86",
+  "http3_smoke_tests": 3,
+  "prepared_delta_count": 486,
+  "prepared_r2_export_sha256": "21905f9c0d9f4b57de8d6777a009d2183269de702f4180d5659c0f170b33d364",
+  "production_deployment": false,
+  "provenance": "local FreeBSD port recipe, selected archives verified against local distinfo; external comparison pending review",
+  "quiche": "0.24.5",
+  "release_graph": {
+    "compiled": 80,
+    "fresh": 12
+  },
+  "release_identical_to_G7B": true,
+  "release_sha256": {
+    "libquiche.a": "505387ba36b6230f2066b8b93dd2aaa6f4f0d3f74f63ffa1ab5efbff3b4d3c57",
+    "libquiche.so": "0d0c050014addbf80ea8a731555c50ad709c8c38d80ceda52db04452c8089bd4",
+    "quiche-client": "e92757ae2da1d1747ba7db1279daaf4c8ff950a5e90c5c9145729d710391281c",
+    "quiche-server": "154e14c5be24743ec8b3675d31620669c699c39b4b2e9d1bda17c22d8d8dbbe8",
+    "quiche.pc": "faeb17178e0958d195ab859d658e8562d6d2100456df3a5943ec77ab8df4ebd9"
+  },
+  "rust_tests": {
+    "failed": 0,
+    "ignored": 0,
+    "passed": 983
+  },
+  "source_executable_mode_replay": "PASS",
+  "source_replay": "PASS",
+  "status": "VALIDATED_CANDIDATE_ONLY",
+  "test_graph": {
+    "compiled": 108,
+    "fresh": 0
+  },
+  "toolchain": {
+    "llvm": "23.1.1",
+    "platform": "FreeBSD 15.1-RELEASE-p7 amd64",
+    "rust": "1.99.1",
+    "rust_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+  },
+  "validation_report_sha256": "974bad9706166040c7b3dc7d5f9fbd1412d9f5cb3198e3fc25064b62b65ae461"
+}

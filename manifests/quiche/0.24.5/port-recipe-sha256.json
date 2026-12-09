@@ -1,0 +1,9 @@
+{
+  "Makefile": "9e54821cb21e0060b06800483fc98179f12117f5f5edd65a7e18642f493b0c4e",
+  "Makefile.crates": "276833f4436b3ce4a2de33e9908fc015e9327c78d501a5c73cb9f99de1fe08c6",
+  "distinfo": "04a87c63c25d70016da5ea1c5695a462b02ebc98f4d9e3c24bb86f80fc2958f5",
+  "files/patch-cargo-crates_boring-sys-4.17.0_deps_boringssl_src_include_openssl_base.h": "c07c13d3313ba716d0231c9ebdc4a4f38586fab86b5248a56a1148d08900ad7c",
+  "files/patch-quiche_src_build.rs": "a1e51e2362642a6c63b78cb8b870276defc831db92ad1f2c56218ad0b57691fa",
+  "files/patch-quiche_src_crypto_boringssl.rs": "c4204828ba9612e68a22e68ec1106781b27977830d37e7ea6e25aaefcc0bf400",
+  "pkg-descr": "078dd2dff5eee69975348a466a5785894af26c97c0b456b5430be4c56ee0ca22"
+}

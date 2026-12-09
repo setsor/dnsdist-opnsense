@@ -37,6 +37,12 @@ The new local dnsdist package SHA256 is `76ae940d3cdb14c4fa135346bdd7b1753b3ce2d
 
 **Important:** the existing GitHub release linked above still contains the **October** package (SHA256 `44ff2addaa44dfbe094628e7a3c16eb75991b88f136b34834c29e4902dae11c2`). The **November package is documented but has not been published as a new GitHub release asset**; do not substitute the November checksum for the October asset.
 
+## December 2026 development checkpoint — Quiche 0.24.5 B13
+
+On **2026-12-09**, the Quiche 0.24.5 development candidate completed the selected Rust test and release builds with **zero compiler warnings**, 983/983 Rust tests, six supplemental dependency probes and three HTTP/3 smoke tests. The release artifacts matched the prior G7B baseline byte-for-byte, and the cumulative patch was replayed against an independently prepared FreeBSD port with matching source and executable-mode ledgers.
+
+**[Read the B13 validation record, cumulative source patch and build provenance](QUICHE-B13-VALIDATION.md).** This is a development checkpoint, not a new binary release. Integration with dnsdist 2.1.4 (B14) is pending; the published dnsdist 2.1.3 release and production deployment are unchanged.
+
 ## Previous release — dnsdist 2.1.2
 
 **[dnsdist 2.1.2 OPNsense compatibility repack](https://github.com/setsor/dnsdist-opnsense/releases/tag/v2.1.2-opnsense-freebsd15-amd64)**

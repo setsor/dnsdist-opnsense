@@ -1,0 +1,337 @@
+--- a/cargo-crates/futures-timer-3.0.3/Cargo.toml
++++ b/cargo-crates/futures-timer-3.0.3/Cargo.toml
+@@ -44,3 +44,6 @@
+     "gloo-timers",
+     "send_wrapper",
+ ]
++
++[lints.rust]
++unexpected_cfgs = { level = "warn", check-cfg = ['cfg(assert_timer_heap_consistent)'] }
+--- a/cargo-crates/futures-timer-3.0.3/src/native/atomic_waker.rs
++++ b/cargo-crates/futures-timer-3.0.3/src/native/atomic_waker.rs
+@@ -42,8 +42,8 @@
+     /// Create an `AtomicWaker`.
+     pub fn new() -> AtomicWaker {
+         // Make sure that task is Sync
+-        trait AssertSync: Sync {}
+-        impl AssertSync for Waker {}
++        fn assert_sync<T: Sync>() {}
++        assert_sync::<Waker>();
+ 
+         AtomicWaker {
+             state: AtomicUsize::new(WAITING),
+@@ -104,7 +104,7 @@
+     /// }
+     /// ```
+     pub fn register(&self, waker: &Waker) {
+-        match self.state.compare_and_swap(WAITING, REGISTERING, Acquire) {
++        match self.state.compare_exchange(WAITING, REGISTERING, Acquire, Acquire).unwrap_or_else(|previous| previous) {
+             WAITING => {
+                 unsafe {
+                     // Locked acquired, update the waker cell
+--- a/cargo-crates/futures-util-0.3.31/src/fns.rs
++++ b/cargo-crates/futures-util-0.3.31/src/fns.rs
+@@ -29,20 +29,6 @@
+     }
+ }
+ 
+-// Not used, but present for completeness
+-#[allow(unreachable_pub)]
+-pub trait Fn1<A>: FnMut1<A> {
+-    fn call(&self, arg: A) -> Self::Output;
+-}
+-
+-impl<T, A, R> Fn1<A> for T
+-where
+-    T: Fn(A) -> R,
+-{
+-    fn call(&self, arg: A) -> R {
+-        self(arg)
+-    }
+-}
+ 
+ macro_rules! trivial_fn_impls {
+     ($name:ident <$($arg:ident),*> $t:ty = $debug:literal) => {
+@@ -60,11 +46,6 @@
+                 self.call_once(arg)
+             }
+         }
+-        impl<$($arg,)* A> Fn1<A> for $t where Self: FnOnce1<A> {
+-            fn call(&self, arg: A) -> Self::Output {
+-                self.call_once(arg)
+-            }
+-        }
+         pub(crate) fn $name<$($arg),*>() -> $t {
+             Default::default()
+         }
+@@ -108,15 +89,6 @@
+ {
+     fn call_mut(&mut self, arg: A) -> Self::Output {
+         self.1.call_mut(self.0.call_mut(arg))
+-    }
+-}
+-impl<F, G, A> Fn1<A> for ChainFn<F, G>
+-where
+-    F: Fn1<A>,
+-    G: Fn1<F::Output>,
+-{
+-    fn call(&self, arg: A) -> Self::Output {
+-        self.1.call(self.0.call(arg))
+     }
+ }
+ pub(crate) fn chain_fn<F, G>(f: F, g: G) -> ChainFn<F, G> {
+@@ -161,16 +133,6 @@
+         arg
+     }
+ }
+-#[allow(single_use_lifetimes)] // https://github.com/rust-lang/rust/issues/55058
+-impl<F, A> Fn1<A> for InspectFn<F>
+-where
+-    F: for<'a> Fn1<&'a A, Output = ()>,
+-{
+-    fn call(&self, arg: A) -> Self::Output {
+-        self.0.call(&arg);
+-        arg
+-    }
+-}
+ pub(crate) fn inspect_fn<F>(f: F) -> InspectFn<F> {
+     InspectFn(f)
+ }
+@@ -195,14 +157,6 @@
+         arg.map(|x| self.0.call_mut(x))
+     }
+ }
+-impl<F, T, E> Fn1<Result<T, E>> for MapOkFn<F>
+-where
+-    F: Fn1<T>,
+-{
+-    fn call(&self, arg: Result<T, E>) -> Self::Output {
+-        arg.map(|x| self.0.call(x))
+-    }
+-}
+ pub(crate) fn map_ok_fn<F>(f: F) -> MapOkFn<F> {
+     MapOkFn(f)
+ }
+@@ -225,14 +179,6 @@
+ {
+     fn call_mut(&mut self, arg: Result<T, E>) -> Self::Output {
+         arg.map_err(|x| self.0.call_mut(x))
+-    }
+-}
+-impl<F, T, E> Fn1<Result<T, E>> for MapErrFn<F>
+-where
+-    F: Fn1<E>,
+-{
+-    fn call(&self, arg: Result<T, E>) -> Self::Output {
+-        arg.map_err(|x| self.0.call(x))
+     }
+ }
+ pub(crate) fn map_err_fn<F>(f: F) -> MapErrFn<F> {
+@@ -263,16 +209,6 @@
+         }
+     }
+ }
+-impl<'a, F, T, E> Fn1<&'a Result<T, E>> for InspectOkFn<F>
+-where
+-    F: Fn1<&'a T, Output = ()>,
+-{
+-    fn call(&self, arg: &'a Result<T, E>) -> Self::Output {
+-        if let Ok(x) = arg {
+-            self.0.call(x)
+-        }
+-    }
+-}
+ pub(crate) fn inspect_ok_fn<F>(f: F) -> InspectOkFn<F> {
+     InspectOkFn(f)
+ }
+@@ -301,16 +237,6 @@
+         }
+     }
+ }
+-impl<'a, F, T, E> Fn1<&'a Result<T, E>> for InspectErrFn<F>
+-where
+-    F: Fn1<&'a E, Output = ()>,
+-{
+-    fn call(&self, arg: &'a Result<T, E>) -> Self::Output {
+-        if let Err(x) = arg {
+-            self.0.call(x)
+-        }
+-    }
+-}
+ pub(crate) fn inspect_err_fn<F>(f: F) -> InspectErrFn<F> {
+     InspectErrFn(f)
+ }
+@@ -340,14 +266,6 @@
+         arg.unwrap_or_else(|x| self.0.call_mut(x))
+     }
+ }
+-impl<F, T, E> Fn1<Result<T, E>> for UnwrapOrElseFn<F>
+-where
+-    F: Fn1<E, Output = T>,
+-{
+-    fn call(&self, arg: Result<T, E>) -> Self::Output {
+-        arg.unwrap_or_else(|x| self.0.call(x))
+-    }
+-}
+ pub(crate) fn unwrap_or_else_fn<F>(f: F) -> UnwrapOrElseFn<F> {
+     UnwrapOrElseFn(f)
+ }
+--- a/cargo-crates/futures-util-0.3.31/src/stream/stream/flatten_unordered.rs
++++ b/cargo-crates/futures-util-0.3.31/src/stream/stream/flatten_unordered.rs
+@@ -65,7 +65,7 @@
+     fn start_polling(&self) -> Option<(u8, PollStateBomb<'_, impl FnOnce(&Self) -> u8>)> {
+         let value = self
+             .state
+-            .fetch_update(Ordering::SeqCst, Ordering::SeqCst, |value| {
++            .try_update(Ordering::SeqCst, Ordering::SeqCst, |value| {
+                 if value & WAKING == NONE {
+                     Some(POLLING)
+                 } else {
+@@ -88,7 +88,7 @@
+     ) -> Option<(u8, PollStateBomb<'_, impl FnOnce(&Self) -> u8>)> {
+         let value = self
+             .state
+-            .fetch_update(Ordering::SeqCst, Ordering::SeqCst, |value| {
++            .try_update(Ordering::SeqCst, Ordering::SeqCst, |value| {
+                 let mut next_value = value | to_poll;
+                 if value & (WOKEN | POLLING) == NONE {
+                     next_value |= WAKING;
+@@ -122,7 +122,7 @@
+     ///     So no wrapped waker can touch the inner waker's cell, it's safe to poll again.
+     fn stop_polling(&self, to_poll: u8, will_be_woken: bool) -> u8 {
+         self.state
+-            .fetch_update(Ordering::SeqCst, Ordering::SeqCst, |mut value| {
++            .try_update(Ordering::SeqCst, Ordering::SeqCst, |mut value| {
+                 let mut next_value = to_poll;
+ 
+                 value &= NEED_TO_POLL_ALL;
+@@ -140,7 +140,7 @@
+     fn stop_waking(&self) -> u8 {
+         let value = self
+             .state
+-            .fetch_update(Ordering::SeqCst, Ordering::SeqCst, |value| {
++            .try_update(Ordering::SeqCst, Ordering::SeqCst, |value| {
+                 let next_value = value & !WAKING | WOKEN;
+ 
+                 if next_value != value {
+--- a/cargo-crates/relative-path-1.9.3/src/lib.rs
++++ b/cargo-crates/relative-path-1.9.3/src/lib.rs
+@@ -1112,7 +1112,7 @@
+     /// ```
+     #[deprecated(note = "RelativePath implements std::fmt::Display directly")]
+     #[must_use]
+-    pub fn display(&self) -> Display {
++    pub fn display(&self) -> Display<'_> {
+         Display { path: self }
+     }
+ 
+@@ -1151,7 +1151,7 @@
+     /// assert_eq!(None, it.next());
+     /// ```
+     #[must_use]
+-    pub fn components(&self) -> Components {
++    pub fn components(&self) -> Components<'_> {
+         Components::new(&self.inner)
+     }
+ 
+@@ -1174,7 +1174,7 @@
+     /// assert_eq!(it.next(), None)
+     /// ```
+     #[must_use]
+-    pub fn iter(&self) -> Iter {
++    pub fn iter(&self) -> Iter<'_> {
+         Iter {
+             inner: self.components(),
+         }
+--- a/cargo-crates/semver-1.0.26/src/identifier.rs
++++ b/cargo-crates/semver-1.0.26/src/identifier.rs
+@@ -67,13 +67,11 @@
+ // allows size_of::<Version>() == size_of::<Option<Version>>().
+ 
+ use crate::alloc::alloc::{alloc, dealloc, handle_alloc_error, Layout};
+-use core::isize;
+ use core::mem;
+ use core::num::{NonZeroU64, NonZeroUsize};
+ use core::ptr::{self, NonNull};
+ use core::slice;
+ use core::str;
+-use core::usize;
+ 
+ const PTR_BYTES: usize = mem::size_of::<NonNull<u8>>();
+ 
+--- a/cargo-crates/toml_edit-0.22.27/src/inline_table.rs
++++ b/cargo-crates/toml_edit-0.22.27/src/inline_table.rs
+@@ -622,6 +622,7 @@
+ }
+ 
+ // `{ key1 = value1, ... }`
++#[cfg(feature = "display")]
+ pub(crate) const DEFAULT_INLINE_KEY_DECOR: (&str, &str) = (" ", " ");
+ 
+ /// A view into a single location in an [`InlineTable`], which may be vacant or occupied.
+--- a/cargo-crates/toml_edit-0.22.27/src/key.rs
++++ b/cargo-crates/toml_edit-0.22.27/src/key.rs
+@@ -1,3 +1,4 @@
++#[cfg(feature = "display")]
+ use std::borrow::Cow;
+ use std::str::FromStr;
+ 
+--- a/cargo-crates/toml_edit-0.22.27/src/raw_string.rs
++++ b/cargo-crates/toml_edit-0.22.27/src/raw_string.rs
+@@ -38,6 +38,7 @@
+         }
+     }
+ 
++    #[cfg(feature = "display")]
+     pub(crate) fn to_str<'s>(&'s self, input: &'s str) -> &'s str {
+         match &self.0 {
+             RawStringInner::Empty => "",
+@@ -48,6 +49,7 @@
+         }
+     }
+ 
++    #[cfg(feature = "display")]
+     pub(crate) fn to_str_with_default<'s>(
+         &'s self,
+         input: Option<&'s str>,
+--- a/cargo-crates/toml_edit-0.22.27/src/repr.rs
++++ b/cargo-crates/toml_edit-0.22.27/src/repr.rs
+@@ -1,3 +1,4 @@
++#[cfg(feature = "display")]
+ use std::borrow::Cow;
+ 
+ use crate::RawString;
+--- a/cargo-crates/toml_edit-0.22.27/src/table.rs
++++ b/cargo-crates/toml_edit-0.22.27/src/table.rs
+@@ -4,6 +4,7 @@
+ 
+ use crate::key::Key;
+ use crate::repr::Decor;
++#[cfg(feature = "display")]
+ use crate::value::DEFAULT_VALUE_DECOR;
+ use crate::{InlineTable, InternalString, Item, KeyMut, Value};
+ 
+@@ -536,9 +537,13 @@
+ }
+ 
+ // `key1 = value1`
++#[cfg(feature = "display")]
+ pub(crate) const DEFAULT_ROOT_DECOR: (&str, &str) = ("", "");
++#[cfg(feature = "display")]
+ pub(crate) const DEFAULT_KEY_DECOR: (&str, &str) = ("", " ");
++#[cfg(feature = "display")]
+ pub(crate) const DEFAULT_TABLE_DECOR: (&str, &str) = ("\n", "");
++#[cfg(feature = "display")]
+ pub(crate) const DEFAULT_KEY_PATH_DECOR: (&str, &str) = ("", "");
+ 
+ /// An owned iterator type over [`Table`]'s [`Key`]/[`Item`] pairs
+--- a/cargo-crates/toml_edit-0.22.27/src/value.rs
++++ b/cargo-crates/toml_edit-0.22.27/src/value.rs
+@@ -366,6 +366,7 @@
+ // `key1 = value1`
+ pub(crate) const DEFAULT_VALUE_DECOR: (&str, &str) = (" ", "");
+ // `{ key = value }`
++#[cfg(feature = "display")]
+ pub(crate) const DEFAULT_TRAILING_VALUE_DECOR: (&str, &str) = (" ", " ");
+ // `[value1, value2]`
+ pub(crate) const DEFAULT_LEADING_VALUE_DECOR: (&str, &str) = ("", "");
