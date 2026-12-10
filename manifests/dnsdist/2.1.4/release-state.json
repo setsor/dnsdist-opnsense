@@ -1,0 +1,57 @@
+{
+  "base": "15.1-RELEASE-p8",
+  "binary_release_status": "pending publication and source-distribution review",
+  "dev_installation_evidence_sha256": "e05fdd3366c13c94c63b66ed158e3200333ce8877c2b549eb859ff77e9f99433",
+  "dev_installation_validated": true,
+  "dev_official_runtime_files_match": 98,
+  "dev_other_package_changes": 0,
+  "dev_runtime_files_match": 99,
+  "dev_runtime_protocols_passed": 8,
+  "dnsdist_dev_service_enabled": false,
+  "dnsdist_installed": true,
+  "dnsdist_installed_on_dev": true,
+  "dnstap": "off",
+  "engines": "off",
+  "github_checkpoint": "source and evidence summary only",
+  "github_published": false,
+  "official_build_and_runtime_packages": 45,
+  "official_runtime_packages": 17,
+  "packages": {
+    "dnsdist": {
+      "bytes": 3594063,
+      "sha256": "48b231a2354213d3c12a05f78b84d206b27612e427269f4f68c802d0eaf3d958",
+      "version": "2.1.4"
+    },
+    "quiche": {
+      "bytes": 25626112,
+      "sha256": "bbf7f05861d57cc703ccf85d7ee4adb194770851aa1e3610ff76e350c1411408",
+      "version": "0.24.5_11"
+    }
+  },
+  "production_compatibility_status": "NOT_YET_VALIDATED",
+  "production_compatible": false,
+  "production_preflight": {
+    "base_and_official_runtime_hashes_match": 98,
+    "dnstap_hints": "comments and examples only; no match in active configuration in static scan",
+    "effective_config_test_pending": true,
+    "engine_hints": 0,
+    "local_package_checks_passed": 3,
+    "package_version_origin_match": 17,
+    "production_upgrade_performed": false,
+    "repository_label_exceptions": [
+      "lmdb0",
+      "re2",
+      "tinycdb"
+    ],
+    "repository_labels_match": 14
+  },
+  "production_release_authorized": false,
+  "providers": "on",
+  "quiche_installed_on_dev": true,
+  "quiche_probe_warning_lines": 36,
+  "release_authorized": false,
+  "runtime_files": 99,
+  "source_stage": "B14R4AR1",
+  "stage": "B15R3_DEV_VALIDATED_RELEASE_CANDIDATE",
+  "target": "OPNsense 26.7.11 (amd64)"
+}

@@ -41,7 +41,13 @@ The new local dnsdist package SHA256 is `76ae940d3cdb14c4fa135346bdd7b1753b3ce2d
 
 On **2026-12-09**, the Quiche 0.24.5 development candidate completed the selected Rust test and release builds with **zero compiler warnings**, 983/983 Rust tests, six supplemental dependency probes and three HTTP/3 smoke tests. The release artifacts matched the prior G7B baseline byte-for-byte, and the cumulative patch was replayed against an independently prepared FreeBSD port with matching source and executable-mode ledgers.
 
-**[Read the B13 validation record, cumulative source patch and build provenance](QUICHE-B13-VALIDATION.md).** This is a development checkpoint, not a new binary release. Integration with dnsdist 2.1.4 (B14) is pending; the published dnsdist 2.1.3 release and production deployment are unchanged.
+**[Read the B13 validation record, cumulative source patch and build provenance](QUICHE-B13-VALIDATION.md).** This is a development checkpoint, not a new binary release. Integration with dnsdist 2.1.4 has since been validated on OPNsense 26.7.11 DEV (see the next checkpoint); the published dnsdist 2.1.3 release and production deployment are unchanged.
+
+## December 2026 development checkpoint — dnsdist 2.1.4 / Quiche 0.24.5_11
+
+On **2026-12-10**, dnsdist 2.1.4 and project Quiche 0.24.5_11 were validated and installed on OPNsense **26.7.11 / FreeBSD 15.1-RELEASE-p8 amd64** DEV. All eight DNS protocol cases passed (UDP, TCP, DoT, DoQ, DoH2 GET/POST and DoH3 GET/POST); all 99 runtime library hashes matched. DNSdist uses the official OPNsense OpenSSL ABI 17, with Providers enabled and ENGINE disabled. DNSTAP is disabled in this profile. DNSdist compiler/configure/stage QA warnings: zero. Quiche R4 includes compiler-family probe diagnostics; raw logs are not warning-free.
+
+**[Read the B14/B15 validation, compatibility limits and build provenance](DNSDIST-B14-B15-VALIDATION.md).** See [build instructions](build/dnsdist/2.1.4/BUILD.md) and [package SHA-256 values](manifests/dnsdist/2.1.4/SHA256SUMS). This is a source/provenance checkpoint for a DEV-validated candidate; binary release assets are not yet published, and the production upgrade has not been performed. The prior 2.1.3 release remains available.
 
 ## Previous release — dnsdist 2.1.2
 

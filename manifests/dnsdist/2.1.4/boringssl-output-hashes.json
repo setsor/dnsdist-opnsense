@@ -1,0 +1,18 @@
+[
+  {
+    "path": "release/build/quiche-d287ee4b5ff75442/out/build/libssl.a",
+    "sha256": "7b7d50bdb27fa8dd4da252d711797112b5feeb41320da7e716cdb9b2671bef66"
+  },
+  {
+    "path": "release/build/quiche-d287ee4b5ff75442/out/build/ssl/libssl.a",
+    "sha256": "7b7d50bdb27fa8dd4da252d711797112b5feeb41320da7e716cdb9b2671bef66"
+  },
+  {
+    "path": "release/build/quiche-d287ee4b5ff75442/out/build/libcrypto.a",
+    "sha256": "a279f78b669bcef9442b3c0fc7c8d607f09a63f33e40ec980e0e92b33d685d2d"
+  },
+  {
+    "path": "release/build/quiche-d287ee4b5ff75442/out/build/crypto/libcrypto.a",
+    "sha256": "a279f78b669bcef9442b3c0fc7c8d607f09a63f33e40ec980e0e92b33d685d2d"
+  }
+]

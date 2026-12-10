@@ -1,0 +1,28 @@
+# dnsdist 2.1.4 — OPNsense 26.7.11 development checkpoint
+
+Status as of 2026-12-10: **DEV installation validated; production upgrade not performed.** This is an unofficial build, not a PowerDNS or OPNsense release. The published 2.1.3 release remains unchanged.
+
+## Build and package identity
+
+| Component | Validated version |
+| --- | --- |
+| Target | OPNsense 26.7.11 amd64 / FreeBSD 15.1-RELEASE-p8 |
+| dnsdist | 2.1.4 (`dns/dnsdist`) |
+| quiche | 0.24.5_11 (`net/quiche`, project-built companion) |
+| OpenSSL | official OPNsense `openssl-3.5.10,1`, ABI 17 |
+| Toolchain | FreeBSD clang 19.1.7; Rust 1.99.1_4 (rustc 1.99.1, LLVM 23.1.1); Meson 1.12.1 |
+
+See [package checksums](manifests/dnsdist/2.1.4/SHA256SUMS), [dnsdist manifest](manifests/dnsdist/2.1.4/dnsdist-manifest.json), [quiche manifest](manifests/dnsdist/2.1.4/quiche-manifest.json), and [build provenance](build/dnsdist/2.1.4/BUILD.md). The DNSdist package contains the exact tested executable (SHA256 `81c5a60001892c186b1038dbd65660b3ea801335733a672c75b0231a196fc0ec`). The installed and observed shared Quiche library SHA256 is `06537ed5ebae87424bd422b141d5ddcb16b7f2d2488d9edcd179face7ddaaaa5`. Both packages use the ordinary `/usr/local` layout.
+
+## Validation
+
+- B14-R3C-R4: 45 official package identities aligned to the OPNsense/OPNsense-aux catalog, plus project Quiche. B14-R4A-R1: observed dependency closure 46 including Quiche; 130 native DNSdist units, 28 Rust crates, zero compiler/configure/stage QA warnings. Five exact-source warning corrections, no change to the libssl implementation. Provider profile: ENGINE off, Providers on, zero ENGINE imports. No private RUNPATH.
+- Quiche R4: authenticated B13 source ledger (30,734 entries), 983/983 Rust tests, six supplemental probes, three HTTP/3 tests, 168 exported C symbol/type pairs unchanged. R4 contains 36 compiler-family probe diagnostic lines caused by build observation; **not raw zero-warning logs**. Standard port strip and package integrity checked. Native evidence: 399/399 BoringSSL object records, 30 Quiche and three DNSdist Rust-native records, no missing observed objects. This is not a full filesystem trace.
+- B15R2: install the two exact packages on the development appliance; Quiche was reused, DNSdist added, no other installed package changes. 23/23 package payload checks, 17/17 official runtime package identities, 98/98 BASE/official library hashes, 99/99 complete DNSdist runtime closure. UDP, TCP, DoT, DoQ, DoH2 GET/POST and DoH3 GET/POST all passed with the temporary test backend answering `192.0.2.42`. TLS verification was logged for all six encrypted cases. The temporary test instance was stopped and permanent service was not enabled.
+- Production read-only preflight: same OS version and all 98 BASE/official runtime file hashes match. Three installed package repository labels differ (lmdb0, re2, tinycdb); all three local package integrity checks passed and versions/origins match. This does not independently authenticate the original package archives. No production package or configuration changes. Static configuration review found DNSTAP only in comments/examples and no ENGINE hints. Actual configuration execution and live production migration remain pending.
+
+## Important compatibility differences from 2.1.3
+
+This profile uses official OPNsense OpenSSL packages (ABI 17), not the historical FreeBSD BASE OpenSSL ABI 35 build. OpenSSL ENGINE support is disabled, Providers enabled. DNSTAP/FrameStream is disabled in this profile, whereas the previous 2.1.3 build included it. DNSCrypt and the eight tested protocol cases remain enabled. Do not assume compatibility with an arbitrary configuration, another release/architecture, or use of DNSTAP or ENGINE. Review effective config including includes, verify target runtime library identities, and back up package archives and configuration before deployment. Load, endurance, full feature and independently reproducible binary tests are not claimed.
+
+The repository checkpoint provides source deltas and provenance; publication of binary release assets also requires review of complete corresponding source and redistribution notices (including bundled Rust and BoringSSL components). Raw private logs, configuration files, keys and certificates are not included.

@@ -1,0 +1,278 @@
+[
+  {
+    "name": "abseil",
+    "origin": "devel/abseil",
+    "repository": "OPNsense",
+    "version": "20250127.1_3"
+  },
+  {
+    "name": "boost-libs",
+    "origin": "devel/boost-libs",
+    "repository": "OPNsense",
+    "version": "1.92.0"
+  },
+  {
+    "name": "brotli",
+    "origin": "archivers/brotli",
+    "repository": "OPNsense",
+    "version": "1.2.1_2,1"
+  },
+  {
+    "name": "cmake-core",
+    "origin": "devel/cmake-core",
+    "repository": "OPNsense-aux",
+    "version": "3.31.12_4"
+  },
+  {
+    "name": "curl",
+    "origin": "ftp/curl",
+    "repository": "OPNsense",
+    "version": "8.23.0_1"
+  },
+  {
+    "name": "expat",
+    "origin": "textproc/expat2",
+    "repository": "OPNsense",
+    "version": "2.11.0_1"
+  },
+  {
+    "name": "git",
+    "origin": "devel/git",
+    "repository": "OPNsense",
+    "version": "2.56.1_1"
+  },
+  {
+    "name": "gmp",
+    "origin": "math/gmp",
+    "repository": "OPNsense",
+    "version": "6.3.0_1"
+  },
+  {
+    "name": "gnutls",
+    "origin": "security/gnutls",
+    "repository": "OPNsense",
+    "version": "3.8.14_1"
+  },
+  {
+    "name": "icu",
+    "origin": "devel/icu",
+    "repository": "OPNsense",
+    "version": "76.1_1,1"
+  },
+  {
+    "name": "indexinfo",
+    "origin": "print/indexinfo",
+    "repository": "OPNsense",
+    "version": "0.3.1_1"
+  },
+  {
+    "name": "jsoncpp",
+    "origin": "devel/jsoncpp",
+    "repository": "OPNsense",
+    "version": "1.9.8_1"
+  },
+  {
+    "name": "libatomic_ops",
+    "origin": "devel/libatomic_ops",
+    "repository": "OPNsense-aux",
+    "version": "7.10.0_1"
+  },
+  {
+    "name": "libedit",
+    "origin": "devel/libedit",
+    "repository": "OPNsense",
+    "version": "3.1.20260512_1,1"
+  },
+  {
+    "name": "libffi",
+    "origin": "devel/libffi",
+    "repository": "OPNsense",
+    "version": "3.8.2"
+  },
+  {
+    "name": "libidn2",
+    "origin": "dns/libidn2",
+    "repository": "OPNsense",
+    "version": "2.3.8"
+  },
+  {
+    "name": "liblz4",
+    "origin": "archivers/liblz4",
+    "repository": "OPNsense",
+    "version": "1.11.1_1,1"
+  },
+  {
+    "name": "libnghttp2",
+    "origin": "www/libnghttp2",
+    "repository": "OPNsense",
+    "version": "1.71.0_1"
+  },
+  {
+    "name": "libpsl",
+    "origin": "dns/libpsl",
+    "repository": "OPNsense",
+    "version": "0.23.3"
+  },
+  {
+    "name": "libsodium",
+    "origin": "security/libsodium",
+    "repository": "OPNsense",
+    "version": "1.0.22"
+  },
+  {
+    "name": "libtasn1",
+    "origin": "security/libtasn1",
+    "repository": "OPNsense",
+    "version": "4.21.0_1"
+  },
+  {
+    "name": "libunistring",
+    "origin": "devel/libunistring",
+    "repository": "OPNsense",
+    "version": "1.4.2_1"
+  },
+  {
+    "name": "libuv",
+    "origin": "devel/libuv",
+    "repository": "OPNsense",
+    "version": "1.52.1_2"
+  },
+  {
+    "name": "libyaml",
+    "origin": "textproc/libyaml",
+    "repository": "OPNsense",
+    "version": "0.2.7"
+  },
+  {
+    "name": "lmdb0",
+    "origin": "databases/lmdb0",
+    "repository": "OPNsense",
+    "version": "0.9.36_1"
+  },
+  {
+    "name": "lua54",
+    "origin": "lang/lua54",
+    "repository": "OPNsense",
+    "version": "5.4.8_1"
+  },
+  {
+    "name": "meson",
+    "origin": "devel/meson",
+    "repository": "OPNsense-aux",
+    "version": "1.12.1,1"
+  },
+  {
+    "name": "mpdecimal",
+    "origin": "math/mpdecimal",
+    "repository": "OPNsense",
+    "version": "4.0.1"
+  },
+  {
+    "name": "nettle",
+    "origin": "security/nettle",
+    "repository": "OPNsense",
+    "version": "3.10.2_1"
+  },
+  {
+    "name": "ninja",
+    "origin": "devel/ninja",
+    "repository": "OPNsense-aux",
+    "version": "1.13.2,4"
+  },
+  {
+    "name": "openssl",
+    "origin": "security/openssl",
+    "repository": "OPNsense",
+    "version": "3.5.10,1"
+  },
+  {
+    "name": "p11-kit",
+    "origin": "security/p11-kit",
+    "repository": "OPNsense",
+    "version": "0.26.6_1"
+  },
+  {
+    "name": "p5-Error",
+    "origin": "lang/p5-Error",
+    "repository": "OPNsense",
+    "version": "0.17031"
+  },
+  {
+    "name": "pcre2",
+    "origin": "devel/pcre2",
+    "repository": "OPNsense",
+    "version": "10.49_1"
+  },
+  {
+    "name": "perl5",
+    "origin": "lang/perl5.42",
+    "repository": "OPNsense",
+    "version": "5.42.3_1"
+  },
+  {
+    "name": "pkg",
+    "origin": "opnsense/pkg",
+    "repository": "OPNsense",
+    "version": "2.8.4_2,1"
+  },
+  {
+    "name": "pkgconf",
+    "origin": "devel/pkgconf",
+    "repository": "OPNsense",
+    "version": "3.0.11,1"
+  },
+  {
+    "name": "py313-pyyaml",
+    "origin": "devel/py-pyyaml",
+    "repository": "OPNsense",
+    "version": "6.0.4"
+  },
+  {
+    "name": "python313",
+    "origin": "lang/python313",
+    "repository": "OPNsense",
+    "version": "3.13.18_1"
+  },
+  {
+    "name": "quiche",
+    "origin": "net/quiche",
+    "repository": "unknown-repository",
+    "version": "0.24.5_11"
+  },
+  {
+    "name": "re2",
+    "origin": "devel/re2",
+    "repository": "OPNsense",
+    "version": "20251105"
+  },
+  {
+    "name": "readline",
+    "origin": "devel/readline",
+    "repository": "OPNsense",
+    "version": "8.3.6_1"
+  },
+  {
+    "name": "rhash",
+    "origin": "security/rhash",
+    "repository": "OPNsense-aux",
+    "version": "1.4.6_1"
+  },
+  {
+    "name": "rust",
+    "origin": "lang/rust",
+    "repository": "OPNsense-aux",
+    "version": "1.99.1_4"
+  },
+  {
+    "name": "tinycdb",
+    "origin": "databases/tinycdb",
+    "repository": "OPNsense",
+    "version": "0.81"
+  },
+  {
+    "name": "zstd",
+    "origin": "archivers/zstd",
+    "repository": "OPNsense",
+    "version": "1.6.0"
+  }
+]

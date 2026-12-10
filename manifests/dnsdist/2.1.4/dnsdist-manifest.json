@@ -1,0 +1,199 @@
+{
+  "abi": "FreeBSD:15:amd64",
+  "annotations": {
+    "FreeBSD_version": "1501000",
+    "cpe": "cpe:2.3:a:powerdns:dnsdist:2.1.4:::::freebsd15:x64"
+  },
+  "arch": "freebsd:15:x86:64",
+  "categories": [
+    "dns",
+    "net"
+  ],
+  "comment": "Highly DNS-, DoS- and abuse-aware loadbalancer",
+  "deps": {
+    "gnutls": {
+      "origin": "security/gnutls",
+      "version": "3.8.14_1"
+    },
+    "libedit": {
+      "origin": "devel/libedit",
+      "version": "3.1.20260512_1,1"
+    },
+    "libnghttp2": {
+      "origin": "www/libnghttp2",
+      "version": "1.71.0_1"
+    },
+    "libsodium": {
+      "origin": "security/libsodium",
+      "version": "1.0.22"
+    },
+    "lmdb0": {
+      "origin": "databases/lmdb0",
+      "version": "0.9.36_1"
+    },
+    "lua54": {
+      "origin": "lang/lua54",
+      "version": "5.4.8_1"
+    },
+    "openssl": {
+      "origin": "security/openssl",
+      "version": "3.5.10,1"
+    },
+    "quiche": {
+      "origin": "net/quiche",
+      "version": "0.24.5_11"
+    },
+    "re2": {
+      "origin": "devel/re2",
+      "version": "20251105"
+    },
+    "tinycdb": {
+      "origin": "databases/tinycdb",
+      "version": "0.81"
+    }
+  },
+  "desc": "dnsdist is a highly DNS-, DoS- and abuse-aware loadbalancer. Its goal in life\nis to route traffic to the best server, delivering top performance to\nlegitimate users while shunting or blocking abusive traffic.\n\ndnsdist is dynamic, its configuration language is Lua and it can be can be\nchanged at runtime, and its statistics can be queried from a console-like\ninterface or an HTTP API.\n\ndnsdist is used to protect and optimize the DNS traffic of hundreds of millions\nof internet subscribers.\n\n * IPv4, UDP/TCP\n * IPv6, UDP/TCP, 100%25 compliant\n * Remotely pollable statistics for real time graphing\n * High performance\n * SNMP statistics bridge (read only)\n * Dynamically route queries to backend servers\n * Advanced anti-spoofing measures\n * Reconfiguration without downtime\n * Kernel based filtering of harmful traffic, rejecting packets at 'line speed'\n * Internal Lua-based scripted answer generation\n * Question interception, answer reconditioning, NXDOMAIN redirection\n   - Including 'block lists' and security measures\n * Built-in memory efficient cache for increased performance\n * Ability to continue serving data from cache for non-responsive backends\n * Smart rate limiting per user, per subnet, per domain\n * Capable of writing dynamic rules to block harmful traffic",
+  "files": {
+    "/usr/local/etc/dnsdist/dnsdist.conf.sample": {
+      "gname": "wheel",
+      "mtime": 1794221472,
+      "perm": "0644",
+      "sum": "2$y7fmpxxc7y41orbyuc8i6prhu4gzyhn6qakggmtm43aotds978mfiyh16gqqt83n8ypm1jw1askpfabewrw9w9maa4kpexpjd4htqtd",
+      "uname": "root"
+    },
+    "/usr/local/etc/dnsdist/dnsdist.yml.sample": {
+      "gname": "wheel",
+      "mtime": 1793954675,
+      "perm": "0644",
+      "sum": "2$adtbcfi7ah568rpzer71fc3mwk7ahiobfyfyxpmn3d4hxuu7iqmte7yxqobqom93jyca3yymmnzit555czz75ohr3icsp395y3sp5py",
+      "uname": "root"
+    },
+    "/usr/local/etc/rc.d/dnsdist": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0755",
+      "sum": "2$tpzsw51gdh19gph5gmeq1yku9fimqokcp45of3fir6iw4r7kmdqae97qnc8ao9nksah8owz3h9699dpbymba7m375p13keda1u3i51b",
+      "uname": "root"
+    },
+    "/usr/local/sbin/dnsdist": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0755",
+      "sum": "2$q8tb4rrs5fcmttermdmajbhru6ag7rtrtjuzf6ku65y7brgs1bp4gn397suqirpk7pnezbbbbotyibbcw8mka1rdtn6dhp9nx34ej8d",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/dnsdist-2.1.4/GPLv2": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0644",
+      "sum": "2$f6pan9x9ob5mzyx1hw8etj9689fa6nmpxudspi14j9k17a7xtf835x66imd4hjpzidthk534qndkz7y19u9rdesemhiupb58kyrpgan",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/dnsdist-2.1.4/ISCL": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0644",
+      "sum": "2$ormw8n5n1izzudjty14nhid4nqbwrspwxt16skjuisfcoxj1m7iupyz4ox1motp3mf4d5qdxosugeic934f9ebopbys8azzdkrsgddn",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/dnsdist-2.1.4/LICENSE": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0644",
+      "sum": "2$m6nngawpssufbf81ed6s4cmmk85eqk6c8tr64aiukf7kcmexrc4jdqxpqaqqcsyczph9q9h6mc4cnbp1nb3ipt64ksyaxfrkiyozged",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/dnsdist-2.1.4/MIT": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0644",
+      "sum": "2$rpjq76dzu8nwehx96k3f7zb1tyy3dgs7fso5wtm5kzsar4qfs37wb461wf5p1h8nwqnidwz95faija8bgza8bkoxf3h88mhi8jbejjd",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/dnsdist-2.1.4/catalog.mk": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0644",
+      "sum": "2$yjnhihrybzkxgdmr9c96kx1tzfcycw1uqrcd14j3z51h6a767xn46mjh6ao3g3nnjnwpah9hnem75i4769wna14cy8ugubfzzw1ob5n",
+      "uname": "root"
+    },
+    "/usr/local/share/man/man1/dnsdist.1.gz": {
+      "gname": "wheel",
+      "mtime": 1794221548,
+      "perm": "0644",
+      "sum": "2$neptqu3x9sj8tzdxdiok9tuq6g531b6bbjt39dc79kimcdjx8kiwzwq8gu8isf5bco9rt4b3ynpertbcdsd1js1rkdbya9hgbq449hn",
+      "uname": "root"
+    },
+    "/usr/local/share/sbom/pc/dnsdist.pc": {
+      "gname": "wheel",
+      "mtime": 1796934384,
+      "perm": "0600",
+      "sum": "2$yzsxjdtjecd6ymy7kqi8y9sf4jf8bydgf3e8735tgrruwrehwj5djq1jmyj8hjxypadgmtrgx8f9odqayirn1j6nos5aywobezr6gcb",
+      "uname": "root"
+    }
+  },
+  "flatsize": 13263201,
+  "groups": [
+    "_dnsdist"
+  ],
+  "licenselogic": "and",
+  "licenses": [
+    "GPLv2",
+    "ISCL",
+    "MIT"
+  ],
+  "lua_scripts": {
+    "post-install": [
+      "-- args: etc/dnsdist/dnsdist.conf.sample\n  args = {}\n  for arg in string.gmatch(\"etc/dnsdist/dnsdist.conf.sample\", \"%S+\") do\n    table.insert(args, arg)\n  end\n  sample_file = pkg.prefixed_path(args[1])\n  if args[2] == nil then\n    target_file = string.gsub(sample_file,'%.sample$', \"\")\n  else\n    target_file = pkg.prefixed_path(args[2])\n  end\n  if not pkg.stat(target_file) then\n    pkg.copy(sample_file, target_file)\n    if pkg_metalog ~= nil and pkg.metalog_copy ~= nil then\n      pkg.metalog_copy(sample_file, target_file)\n    end\n  end",
+      "-- args: etc/dnsdist/dnsdist.yml.sample\n  args = {}\n  for arg in string.gmatch(\"etc/dnsdist/dnsdist.yml.sample\", \"%S+\") do\n    table.insert(args, arg)\n  end\n  sample_file = pkg.prefixed_path(args[1])\n  if args[2] == nil then\n    target_file = string.gsub(sample_file,'%.sample$', \"\")\n  else\n    target_file = pkg.prefixed_path(args[2])\n  end\n  if not pkg.stat(target_file) then\n    pkg.copy(sample_file, target_file)\n    if pkg_metalog ~= nil and pkg.metalog_copy ~= nil then\n      pkg.metalog_copy(sample_file, target_file)\n    end\n  end"
+    ],
+    "pre-deinstall": [
+      "-- args: etc/dnsdist/dnsdist.conf.sample\n  args = {}\n  for arg in string.gmatch(\"etc/dnsdist/dnsdist.conf.sample\", \"%S+\") do\n    table.insert(args, arg)\n  end\n  sample_file = pkg.prefixed_path(args[1])\n  if args[2] == nil then\n    target_file = string.gsub(sample_file,'%.sample$', \"\")\n  else\n    target_file = pkg.prefixed_path(args[2])\n  end\n  if pkg.filecmp(sample_file, target_file) == 0 then\n    os.remove(target_file)\n  else\n    if not pkg.pkg_upgrade then\n      pkg.print_msg(\"You may need to manually remove \" .. target_file .. \" if it is no longer needed.\")\n    end\n  end",
+      "-- args: etc/dnsdist/dnsdist.yml.sample\n  args = {}\n  for arg in string.gmatch(\"etc/dnsdist/dnsdist.yml.sample\", \"%S+\") do\n    table.insert(args, arg)\n  end\n  sample_file = pkg.prefixed_path(args[1])\n  if args[2] == nil then\n    target_file = string.gsub(sample_file,'%.sample$', \"\")\n  else\n    target_file = pkg.prefixed_path(args[2])\n  end\n  if pkg.filecmp(sample_file, target_file) == 0 then\n    os.remove(target_file)\n  else\n    if not pkg.pkg_upgrade then\n      pkg.print_msg(\"You may need to manually remove \" .. target_file .. \" if it is no longer needed.\")\n    end\n  end"
+    ]
+  },
+  "maintainer": "tremere@cainites.net",
+  "name": "dnsdist",
+  "options": {
+    "CDB": "on",
+    "DNSTAP": "off",
+    "GNUTLS": "on",
+    "IPCIPHER": "on",
+    "LMDB": "on",
+    "LMDB0": "on",
+    "LUA": "on",
+    "LUAJIT": "off",
+    "OPENSSL": "on",
+    "SNMP": "off"
+  },
+  "origin": "dns/dnsdist",
+  "prefix": "/usr/local",
+  "scripts": {
+    "post-deinstall": "if [ -n \"${PKG_ROOTDIR}\" ] && [ \"${PKG_ROOTDIR}\" != \"/\" ]; then\n  PW=\"/usr/sbin/pw -R ${PKG_ROOTDIR}\"\nelse\n  PW=/usr/sbin/pw\nfi\nif ${PW} usershow _dnsdist >/dev/null 2>&1; then\n  echo \"==> You should manually remove the \\\"_dnsdist\\\" user\"\nfi\nif ${PW} groupshow _dnsdist >/dev/null 2>&1; then\n  echo \"==> You should manually remove the \\\"_dnsdist\\\" group\"\nfi",
+    "pre-install": "if [ -n \"${PKG_ROOTDIR}\" ] && [ \"${PKG_ROOTDIR}\" != \"/\" ]; then\n  PW=\"/usr/sbin/pw -R ${PKG_ROOTDIR}\"\nelse\n  PW=/usr/sbin/pw\nfi\necho \"===> Creating groups\"\nif ! ${PW} groupshow _dnsdist >/dev/null 2>&1; then\n  echo \"Creating group '_dnsdist' with gid '208'\"\n  ${PW} groupadd _dnsdist -g 208 || exit $?\nelse\n  echo \"Using existing group '_dnsdist'\"\nfi\necho \"===> Creating users\"\nif ! ${PW} usershow _dnsdist >/dev/null 2>&1; then\n  echo \"Creating user '_dnsdist' with uid '208'\"\n  ${PW} useradd _dnsdist -u 208 -g 208  -c \"dnsdist user\" -d /nonexistent -s /usr/sbin/nologin || exit $?\nelse\n  echo \"Using existing user '_dnsdist'\"\nfi"
+  },
+  "shlibs_required": [
+    "libc++.so.1",
+    "libc.so.7",
+    "libcdb.so.1",
+    "libcrypto.so.17",
+    "libcxxrt.so.1",
+    "libedit.so.0",
+    "libgcc_s.so.1",
+    "libgnutls.so.30",
+    "liblmdb.so.0",
+    "liblua-5.4.so",
+    "libm.so.5",
+    "libnghttp2.so.14",
+    "libquiche.so.0",
+    "libre2.so.11",
+    "libsodium.so.26",
+    "libssl.so.17",
+    "libthr.so.3"
+  ],
+  "users": [
+    "_dnsdist"
+  ],
+  "version": "2.1.4",
+  "www": "https://dnsdist.org/"
+}

@@ -1,0 +1,922 @@
+{
+  "dnsdist": {
+    "bytes": 3594063,
+    "elf": {
+      "/usr/local/sbin/dnsdist": {
+        "engine_imports": 0,
+        "needed": [
+          "liblua-5.4.so",
+          "libm.so.5",
+          "libcdb.so.1",
+          "libcrypto.so.17",
+          "libgnutls.so.30",
+          "libedit.so.0",
+          "libnghttp2.so.14",
+          "libquiche.so.0",
+          "libsodium.so.26",
+          "libssl.so.17",
+          "liblmdb.so.0",
+          "libre2.so.11",
+          "libc++.so.1",
+          "libcxxrt.so.1",
+          "libgcc_s.so.1",
+          "libthr.so.3",
+          "libc.so.7"
+        ],
+        "runpaths": [
+          "/usr/local/lib"
+        ],
+        "soname": []
+      }
+    },
+    "files": {
+      "/usr/local/etc/dnsdist/dnsdist.conf.sample": {
+        "mode": 420,
+        "pkg_sum": "2$y7fmpxxc7y41orbyuc8i6prhu4gzyhn6qakggmtm43aotds978mfiyh16gqqt83n8ypm1jw1askpfabewrw9w9maa4kpexpjd4htqtd",
+        "sha256": "95f6a25c58f9a09a57d63d5f1c72257cf3fdb0e25ddeba25c7668495e92bda7e",
+        "size": 4527,
+        "symlink": null
+      },
+      "/usr/local/etc/dnsdist/dnsdist.yml.sample": {
+        "mode": 420,
+        "pkg_sum": "2$adtbcfi7ah568rpzer71fc3mwk7ahiobfyfyxpmn3d4hxuu7iqmte7yxqobqom93jyca3yymmnzit555czz75ohr3icsp395y3sp5py",
+        "sha256": "653aef7025a24abbd7c347bc0cf509199e3cf847547c5c9d651476bec4bf7025",
+        "size": 7383,
+        "symlink": null
+      },
+      "/usr/local/etc/rc.d/dnsdist": {
+        "mode": 493,
+        "pkg_sum": "2$tpzsw51gdh19gph5gmeq1yku9fimqokcp45of3fir6iw4r7kmdqae97qnc8ao9nksah8owz3h9699dpbymba7m375p13keda1u3i51b",
+        "sha256": "41be3bbda3afc5225150a28e2e7ed3b6336bb262c6b993863c7c6319578957e1",
+        "size": 2882,
+        "symlink": null
+      },
+      "/usr/local/sbin/dnsdist": {
+        "mode": 493,
+        "pkg_sum": "2$q8tb4rrs5fcmttermdmajbhru6ag7rtrtjuzf6ku65y7brgs1bp4gn397suqirpk7pnezbbbbotyibbcw8mka1rdtn6dhp9nx34ej8d",
+        "sha256": "81c5a60001892c186b1038dbd65660b3ea801335733a672c75b0231a196fc0ec",
+        "size": 13221048,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/dnsdist-2.1.4/GPLv2": {
+        "mode": 420,
+        "pkg_sum": "2$f6pan9x9ob5mzyx1hw8etj9689fa6nmpxudspi14j9k17a7xtf835x66imd4hjpzidthk534qndkz7y19u9rdesemhiupb58kyrpgan",
+        "sha256": "9d46577f8a94634744e45a55e89f17f19d9fa1eab1bea84ebff664b2395f3207",
+        "size": 17980,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/dnsdist-2.1.4/ISCL": {
+        "mode": 420,
+        "pkg_sum": "2$ormw8n5n1izzudjty14nhid4nqbwrspwxt16skjuisfcoxj1m7iupyz4ox1motp3mf4d5qdxosugeic934f9ebopbys8azzdkrsgddn",
+        "sha256": "5db969f9a5ebe277f58cd3654464a36bb8d7f6ad1c1c271f9f1342406c3eed7f",
+        "size": 760,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/dnsdist-2.1.4/LICENSE": {
+        "mode": 420,
+        "pkg_sum": "2$m6nngawpssufbf81ed6s4cmmk85eqk6c8tr64aiukf7kcmexrc4jdqxpqaqqcsyczph9q9h6mc4cnbp1nb3ipt64ksyaxfrkiyozged",
+        "sha256": "09cabf43838ec00af29294ebf5790e98a44541e35482162c47e73aa60283f417",
+        "size": 171,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/dnsdist-2.1.4/MIT": {
+        "mode": 420,
+        "pkg_sum": "2$rpjq76dzu8nwehx96k3f7zb1tyy3dgs7fso5wtm5kzsar4qfs37wb461wf5p1h8nwqnidwz95faija8bgza8bkoxf3h88mhi8jbejjd",
+        "sha256": "486396ac4804f36419dbc7ca75d6a0991cfe5eba61d86d5676470edc95b5fc43",
+        "size": 1076,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/dnsdist-2.1.4/catalog.mk": {
+        "mode": 420,
+        "pkg_sum": "2$yjnhihrybzkxgdmr9c96kx1tzfcycw1uqrcd14j3z51h6a767xn46mjh6ao3g3nnjnwpah9hnem75i4769wna14cy8ugubfzzw1ob5n",
+        "sha256": "99c49ead57ef1a11f5521a29b1042f6fbe339b87dcd6713906e3360d06e31ee9",
+        "size": 4660,
+        "symlink": null
+      },
+      "/usr/local/share/man/man1/dnsdist.1.gz": {
+        "mode": 420,
+        "pkg_sum": "2$neptqu3x9sj8tzdxdiok9tuq6g531b6bbjt39dc79kimcdjx8kiwzwq8gu8isf5bco9rt4b3ynpertbcdsd1js1rkdbya9hgbq449hn",
+        "sha256": "33444cd0aede91e79926ba53dfacf5336d6004b4a8376bdaa8500b3631427ea2",
+        "size": 2225,
+        "symlink": null
+      },
+      "/usr/local/share/sbom/pc/dnsdist.pc": {
+        "mode": 384,
+        "pkg_sum": "2$yzsxjdtjecd6ymy7kqi8y9sf4jf8bydgf3e8735tgrruwrehwj5djq1jmyj8hjxypadgmtrgx8f9odqayirn1j6nos5aywobezr6gcb",
+        "sha256": "2d09ac4c10caa846b003098805a6eac8c328b6dc114043071637c6f32a462ece",
+        "size": 489,
+        "symlink": null
+      }
+    },
+    "manifest_entries": 11,
+    "origin": "dns/dnsdist",
+    "payload_checksums_verified": 11,
+    "sha256": "48b231a2354213d3c12a05f78b84d206b27612e427269f4f68c802d0eaf3d958",
+    "version": "2.1.4"
+  },
+  "quiche": {
+    "bytes": 25626112,
+    "elf": {
+      "/usr/local/bin/quiche-client": {
+        "needed": [
+          "libc++.so.1",
+          "libcxxrt.so.1",
+          "libthr.so.3",
+          "libgcc_s.so.1",
+          "libc.so.7"
+        ],
+        "runpaths": [],
+        "soname": []
+      },
+      "/usr/local/bin/quiche-server": {
+        "needed": [
+          "libc++.so.1",
+          "libcxxrt.so.1",
+          "libthr.so.3",
+          "libgcc_s.so.1",
+          "libc.so.7"
+        ],
+        "runpaths": [],
+        "soname": []
+      },
+      "/usr/local/lib/libquiche.so.0.24.5": {
+        "exported_symbols": [
+          [
+            "T",
+            "quiche_accept"
+          ],
+          [
+            "T",
+            "quiche_config_discover_pmtu"
+          ],
+          [
+            "T",
+            "quiche_config_enable_dgram"
+          ],
+          [
+            "T",
+            "quiche_config_enable_early_data"
+          ],
+          [
+            "T",
+            "quiche_config_enable_hystart"
+          ],
+          [
+            "T",
+            "quiche_config_enable_pacing"
+          ],
+          [
+            "T",
+            "quiche_config_free"
+          ],
+          [
+            "T",
+            "quiche_config_grease"
+          ],
+          [
+            "T",
+            "quiche_config_load_cert_chain_from_pem_file"
+          ],
+          [
+            "T",
+            "quiche_config_load_priv_key_from_pem_file"
+          ],
+          [
+            "T",
+            "quiche_config_load_verify_locations_from_directory"
+          ],
+          [
+            "T",
+            "quiche_config_load_verify_locations_from_file"
+          ],
+          [
+            "T",
+            "quiche_config_log_keys"
+          ],
+          [
+            "T",
+            "quiche_config_new"
+          ],
+          [
+            "T",
+            "quiche_config_set_ack_delay_exponent"
+          ],
+          [
+            "T",
+            "quiche_config_set_active_connection_id_limit"
+          ],
+          [
+            "T",
+            "quiche_config_set_application_protos"
+          ],
+          [
+            "T",
+            "quiche_config_set_cc_algorithm"
+          ],
+          [
+            "T",
+            "quiche_config_set_cc_algorithm_name"
+          ],
+          [
+            "T",
+            "quiche_config_set_disable_active_migration"
+          ],
+          [
+            "T",
+            "quiche_config_set_disable_dcid_reuse"
+          ],
+          [
+            "T",
+            "quiche_config_set_initial_congestion_window_packets"
+          ],
+          [
+            "T",
+            "quiche_config_set_initial_max_data"
+          ],
+          [
+            "T",
+            "quiche_config_set_initial_max_stream_data_bidi_local"
+          ],
+          [
+            "T",
+            "quiche_config_set_initial_max_stream_data_bidi_remote"
+          ],
+          [
+            "T",
+            "quiche_config_set_initial_max_stream_data_uni"
+          ],
+          [
+            "T",
+            "quiche_config_set_initial_max_streams_bidi"
+          ],
+          [
+            "T",
+            "quiche_config_set_initial_max_streams_uni"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_ack_delay"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_amplification_factor"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_connection_window"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_idle_timeout"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_pacing_rate"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_recv_udp_payload_size"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_send_udp_payload_size"
+          ],
+          [
+            "T",
+            "quiche_config_set_max_stream_window"
+          ],
+          [
+            "T",
+            "quiche_config_set_stateless_reset_token"
+          ],
+          [
+            "T",
+            "quiche_config_set_ticket_key"
+          ],
+          [
+            "T",
+            "quiche_config_verify_peer"
+          ],
+          [
+            "T",
+            "quiche_conn_active_scids"
+          ],
+          [
+            "T",
+            "quiche_conn_application_proto"
+          ],
+          [
+            "T",
+            "quiche_conn_available_dcids"
+          ],
+          [
+            "T",
+            "quiche_conn_close"
+          ],
+          [
+            "T",
+            "quiche_conn_destination_id"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_max_writable_len"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_purge_outgoing"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_recv"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_recv_front_len"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_recv_queue_byte_size"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_recv_queue_len"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_send"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_send_queue_byte_size"
+          ],
+          [
+            "T",
+            "quiche_conn_dgram_send_queue_len"
+          ],
+          [
+            "T",
+            "quiche_conn_free"
+          ],
+          [
+            "T",
+            "quiche_conn_is_closed"
+          ],
+          [
+            "T",
+            "quiche_conn_is_dgram_recv_queue_full"
+          ],
+          [
+            "T",
+            "quiche_conn_is_dgram_send_queue_full"
+          ],
+          [
+            "T",
+            "quiche_conn_is_draining"
+          ],
+          [
+            "T",
+            "quiche_conn_is_established"
+          ],
+          [
+            "T",
+            "quiche_conn_is_in_early_data"
+          ],
+          [
+            "T",
+            "quiche_conn_is_path_validated"
+          ],
+          [
+            "T",
+            "quiche_conn_is_readable"
+          ],
+          [
+            "T",
+            "quiche_conn_is_resumed"
+          ],
+          [
+            "T",
+            "quiche_conn_is_server"
+          ],
+          [
+            "T",
+            "quiche_conn_is_timed_out"
+          ],
+          [
+            "T",
+            "quiche_conn_local_error"
+          ],
+          [
+            "T",
+            "quiche_conn_max_send_udp_payload_size"
+          ],
+          [
+            "T",
+            "quiche_conn_migrate"
+          ],
+          [
+            "T",
+            "quiche_conn_migrate_source"
+          ],
+          [
+            "T",
+            "quiche_conn_new_scid"
+          ],
+          [
+            "T",
+            "quiche_conn_new_with_tls"
+          ],
+          [
+            "T",
+            "quiche_conn_on_timeout"
+          ],
+          [
+            "T",
+            "quiche_conn_path_event_next"
+          ],
+          [
+            "T",
+            "quiche_conn_path_stats"
+          ],
+          [
+            "T",
+            "quiche_conn_paths_iter"
+          ],
+          [
+            "T",
+            "quiche_conn_peer_cert"
+          ],
+          [
+            "T",
+            "quiche_conn_peer_error"
+          ],
+          [
+            "T",
+            "quiche_conn_peer_streams_left_bidi"
+          ],
+          [
+            "T",
+            "quiche_conn_peer_streams_left_uni"
+          ],
+          [
+            "T",
+            "quiche_conn_peer_transport_params"
+          ],
+          [
+            "T",
+            "quiche_conn_probe_path"
+          ],
+          [
+            "T",
+            "quiche_conn_readable"
+          ],
+          [
+            "T",
+            "quiche_conn_recv"
+          ],
+          [
+            "T",
+            "quiche_conn_retire_dcid"
+          ],
+          [
+            "T",
+            "quiche_conn_retired_scid_next"
+          ],
+          [
+            "T",
+            "quiche_conn_retired_scids"
+          ],
+          [
+            "T",
+            "quiche_conn_scids_left"
+          ],
+          [
+            "T",
+            "quiche_conn_send"
+          ],
+          [
+            "T",
+            "quiche_conn_send_ack_eliciting"
+          ],
+          [
+            "T",
+            "quiche_conn_send_ack_eliciting_on_path"
+          ],
+          [
+            "T",
+            "quiche_conn_send_on_path"
+          ],
+          [
+            "T",
+            "quiche_conn_send_quantum"
+          ],
+          [
+            "T",
+            "quiche_conn_send_quantum_on_path"
+          ],
+          [
+            "T",
+            "quiche_conn_server_name"
+          ],
+          [
+            "T",
+            "quiche_conn_session"
+          ],
+          [
+            "T",
+            "quiche_conn_set_keylog_fd"
+          ],
+          [
+            "T",
+            "quiche_conn_set_keylog_path"
+          ],
+          [
+            "T",
+            "quiche_conn_set_max_idle_timeout"
+          ],
+          [
+            "T",
+            "quiche_conn_set_qlog_fd"
+          ],
+          [
+            "T",
+            "quiche_conn_set_qlog_path"
+          ],
+          [
+            "T",
+            "quiche_conn_set_session"
+          ],
+          [
+            "T",
+            "quiche_conn_source_id"
+          ],
+          [
+            "T",
+            "quiche_conn_source_ids"
+          ],
+          [
+            "T",
+            "quiche_conn_stats"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_capacity"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_finished"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_priority"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_readable"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_readable_next"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_recv"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_send"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_shutdown"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_writable"
+          ],
+          [
+            "T",
+            "quiche_conn_stream_writable_next"
+          ],
+          [
+            "T",
+            "quiche_conn_timeout_as_millis"
+          ],
+          [
+            "T",
+            "quiche_conn_timeout_as_nanos"
+          ],
+          [
+            "T",
+            "quiche_conn_trace_id"
+          ],
+          [
+            "T",
+            "quiche_conn_writable"
+          ],
+          [
+            "T",
+            "quiche_connect"
+          ],
+          [
+            "T",
+            "quiche_connection_id_iter_free"
+          ],
+          [
+            "T",
+            "quiche_connection_id_iter_next"
+          ],
+          [
+            "T",
+            "quiche_enable_debug_logging"
+          ],
+          [
+            "T",
+            "quiche_get_varint"
+          ],
+          [
+            "T",
+            "quiche_h3_config_enable_extended_connect"
+          ],
+          [
+            "T",
+            "quiche_h3_config_free"
+          ],
+          [
+            "T",
+            "quiche_h3_config_new"
+          ],
+          [
+            "T",
+            "quiche_h3_config_set_max_field_section_size"
+          ],
+          [
+            "T",
+            "quiche_h3_config_set_qpack_blocked_streams"
+          ],
+          [
+            "T",
+            "quiche_h3_config_set_qpack_max_table_capacity"
+          ],
+          [
+            "T",
+            "quiche_h3_conn_free"
+          ],
+          [
+            "T",
+            "quiche_h3_conn_new_with_transport"
+          ],
+          [
+            "T",
+            "quiche_h3_conn_poll"
+          ],
+          [
+            "T",
+            "quiche_h3_conn_stats"
+          ],
+          [
+            "T",
+            "quiche_h3_dgram_enabled_by_peer"
+          ],
+          [
+            "T",
+            "quiche_h3_event_for_each_header"
+          ],
+          [
+            "T",
+            "quiche_h3_event_free"
+          ],
+          [
+            "T",
+            "quiche_h3_event_headers_has_more_frames"
+          ],
+          [
+            "T",
+            "quiche_h3_event_type"
+          ],
+          [
+            "T",
+            "quiche_h3_extended_connect_enabled_by_peer"
+          ],
+          [
+            "T",
+            "quiche_h3_for_each_setting"
+          ],
+          [
+            "T",
+            "quiche_h3_parse_extensible_priority"
+          ],
+          [
+            "T",
+            "quiche_h3_recv_body"
+          ],
+          [
+            "T",
+            "quiche_h3_send_additional_headers"
+          ],
+          [
+            "T",
+            "quiche_h3_send_body"
+          ],
+          [
+            "T",
+            "quiche_h3_send_goaway"
+          ],
+          [
+            "T",
+            "quiche_h3_send_priority_update_for_request"
+          ],
+          [
+            "T",
+            "quiche_h3_send_request"
+          ],
+          [
+            "T",
+            "quiche_h3_send_response"
+          ],
+          [
+            "T",
+            "quiche_h3_send_response_with_priority"
+          ],
+          [
+            "T",
+            "quiche_h3_take_last_priority_update"
+          ],
+          [
+            "T",
+            "quiche_header_info"
+          ],
+          [
+            "T",
+            "quiche_negotiate_version"
+          ],
+          [
+            "T",
+            "quiche_path_event_closed"
+          ],
+          [
+            "T",
+            "quiche_path_event_failed_validation"
+          ],
+          [
+            "T",
+            "quiche_path_event_free"
+          ],
+          [
+            "T",
+            "quiche_path_event_new"
+          ],
+          [
+            "T",
+            "quiche_path_event_peer_migrated"
+          ],
+          [
+            "T",
+            "quiche_path_event_reused_source_connection_id"
+          ],
+          [
+            "T",
+            "quiche_path_event_type"
+          ],
+          [
+            "T",
+            "quiche_path_event_validated"
+          ],
+          [
+            "T",
+            "quiche_put_varint"
+          ],
+          [
+            "T",
+            "quiche_retry"
+          ],
+          [
+            "T",
+            "quiche_socket_addr_iter_free"
+          ],
+          [
+            "T",
+            "quiche_socket_addr_iter_next"
+          ],
+          [
+            "T",
+            "quiche_stream_iter_free"
+          ],
+          [
+            "T",
+            "quiche_stream_iter_next"
+          ],
+          [
+            "T",
+            "quiche_version"
+          ],
+          [
+            "T",
+            "quiche_version_is_supported"
+          ]
+        ],
+        "needed": [
+          "libc++.so.1",
+          "libcxxrt.so.1",
+          "libthr.so.3",
+          "libgcc_s.so.1",
+          "libc.so.7"
+        ],
+        "runpaths": [],
+        "soname": [
+          "libquiche.so.0"
+        ]
+      }
+    },
+    "files": {
+      "/usr/local/bin/quiche-client": {
+        "mode": 365,
+        "pkg_sum": "2$h7m1mzbepuaa5z8s8ymskd1u6gdcbdj9trkteeenp8187yndyswu4b34udg4b3m1mfgmu5qxaceu3se79pcaxq97mhs5bid4dsaz4gn",
+        "sha256": "55f21c7021033756b0f420faf5584eb340a2867c0353e9382a99f319cdaa4344",
+        "size": 4752912,
+        "symlink": null
+      },
+      "/usr/local/bin/quiche-server": {
+        "mode": 365,
+        "pkg_sum": "2$93nbp5g4i3sqhf8y5un8nyo9s9q8gziisuqostp47rkebthbystikethja61unbktuz14g1wpdeqydqp5bztua8by1p6z1x1ks54gan",
+        "sha256": "cafe53d3cc58b0d1633ca18e25d2ee9800b5db3fcbb0b15fd81b7ef41aa314c5",
+        "size": 4839904,
+        "symlink": null
+      },
+      "/usr/local/include/quiche.h": {
+        "mode": 420,
+        "pkg_sum": "2$9jxsnc73xb5g48w73odjtdjzoj95tzmz1ewuythutxwmwz5xpaoxg3i58otfnf7hsfnzuruor8qr4qiefnzdp6x9x31r7psco64sj1n",
+        "sha256": "4600c9039ffbae976905d0fbfe14dc0f6afd2b9770c346bf8a4268f533fe244d",
+        "size": 48084,
+        "symlink": null
+      },
+      "/usr/local/lib/libquiche.a": {
+        "mode": 420,
+        "pkg_sum": "2$rb35gd9f3zr5t9fd8q3ht1ffpc1f3qnt1j8cmesu4p3nzpnk94esofz1fy8nm63msq8w1hmmtajbytncro9pny8xsn5bd91ez6h91ky",
+        "sha256": "51af93acf2c9f52d8d03e50bc3b7f0b97c0acabd2de8e23c671dbc478ff86709",
+        "size": 113045120,
+        "symlink": null
+      },
+      "/usr/local/lib/libquiche.so": {
+        "mode": 448,
+        "pkg_sum": "2$ku66ezom1gq5btcmsikgz67us6fc4u7he1bmwztwtswmh5nzk9hgg6w96kf3eateycd9tnx5jcss4tnjsxk1cw1eh6wyyjbhcfm9dmb",
+        "sha256": "99baf8c5d6f63709de3403a8f497b415d8e7a2f5323b7048dd7becfb376f3757",
+        "size": 0,
+        "symlink": "libquiche.so.0.24.5"
+      },
+      "/usr/local/lib/libquiche.so.0": {
+        "mode": 448,
+        "pkg_sum": "2$ku66ezom1gq5btcmsikgz67us6fc4u7he1bmwztwtswmh5nzk9hgg6w96kf3eateycd9tnx5jcss4tnjsxk1cw1eh6wyyjbhcfm9dmb",
+        "sha256": "99baf8c5d6f63709de3403a8f497b415d8e7a2f5323b7048dd7becfb376f3757",
+        "size": 0,
+        "symlink": "libquiche.so.0.24.5"
+      },
+      "/usr/local/lib/libquiche.so.0.24.5": {
+        "mode": 420,
+        "pkg_sum": "2$bo63bbwxz7xqmsoszddeb5p8odaixsyz1oxp8ex4yjzsjya8mgccochd41agsuwi3jwxtram3abmkjortds94we8egthdpqd44a5zpn",
+        "sha256": "06537ed5ebae87424bd422b141d5ddcb16b7f2d2488d9edcd179face7ddaaaa5",
+        "size": 3070432,
+        "symlink": null
+      },
+      "/usr/local/libdata/pkgconfig/quiche.pc": {
+        "mode": 420,
+        "pkg_sum": "2$tk6cxj8m6o9drep6xwpow9h44bpc5dfube1jdku7ierdsggq7tja7nyhd51cr8j17qzxu9z3ayq1rzep96ekamrieo1mjdza63689yn",
+        "sha256": "f1617e3851ef77802da4d04a7fb6982cef454392e2470928fea643a69436da0a",
+        "size": 250,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/quiche-0.24.5_11/BSD2CLAUSE": {
+        "mode": 420,
+        "pkg_sum": "2$9uem8qy617fqd868i3hdibabqdcqsa3fpfkm1yxau6zhnmyjy3hrhn9eg9yyszem5aiarn4iq5fm1wmme6a9nytnroh3dq8rbb1xrzn",
+        "sha256": "2ef4b5abfce387a83933bda738e72467a79d15c1c17679143ec55011dae66b84",
+        "size": 1306,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/quiche-0.24.5_11/LICENSE": {
+        "mode": 420,
+        "pkg_sum": "2$jbefmfhhyf6j5otrw83hded996hc5mbx94f9zzgsrx34ozofq9oerdjt8shdxm9x43sw46s6nj7pst3hgu9cwizayz3jcua66bsatyy",
+        "sha256": "5a0d3730c307e5043500dfa15cbf67dbd44c48215a7cacc445347d55b8c6bf77",
+        "size": 81,
+        "symlink": null
+      },
+      "/usr/local/share/licenses/quiche-0.24.5_11/catalog.mk": {
+        "mode": 420,
+        "pkg_sum": "2$a173xip7t8686fah37hfssesp3a37irsxqnnpamrq8r19fez9wsqnj91pttu1hf69fdgyju4b4atoocic4peoonkefiohtf3946bein",
+        "sha256": "04be97b5e65eca095dd1b69505ff19e7da0a947e05016bbe1c215f18a707db31",
+        "size": 12851,
+        "symlink": null
+      },
+      "/usr/local/share/sbom/pc/quiche.pc": {
+        "mode": 384,
+        "pkg_sum": "2$7it6kx79ratqdrnycb1tac3s7191w87o3tup5hha73xc17hyxhhufiqt3rhrkfazyixy5yzweaxqjj8jzzetxpu5und64xfy6uwjg9y",
+        "sha256": "f7bd1612d0efb775388bf86101a44330ceb687a77d60367e8e09cfb020ba888d",
+        "size": 405,
+        "symlink": null
+      }
+    },
+    "manifest_entries": 12,
+    "origin": "net/quiche",
+    "payload_checksums_verified": 12,
+    "sha256": "bbf7f05861d57cc703ccf85d7ee4adb194770851aa1e3610ff76e350c1411408",
+    "version": "0.24.5_11"
+  }
+}

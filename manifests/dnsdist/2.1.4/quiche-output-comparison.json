@@ -1,0 +1,27 @@
+{
+  "libquiche.a": {
+    "before": "505387ba36b6230f2066b8b93dd2aaa6f4f0d3f74f63ffa1ab5efbff3b4d3c57",
+    "current": "51af93acf2c9f52d8d03e50bc3b7f0b97c0acabd2de8e23c671dbc478ff86709",
+    "identical": false
+  },
+  "libquiche.so": {
+    "before": "0d0c050014addbf80ea8a731555c50ad709c8c38d80ceda52db04452c8089bd4",
+    "current": "75877e5168411a8652c528e0f45ab19d67f438f5c7bfd8a9dd2685878b397cd9",
+    "identical": false
+  },
+  "quiche-client": {
+    "before": "e92757ae2da1d1747ba7db1279daaf4c8ff950a5e90c5c9145729d710391281c",
+    "current": "70b9149ea690f9dd76c82d6feef4c30e7ae2990bd9c3b4d1ed4da85e3f1de4f9",
+    "identical": false
+  },
+  "quiche-server": {
+    "before": "154e14c5be24743ec8b3675d31620669c699c39b4b2e9d1bda17c22d8d8dbbe8",
+    "current": "6b21ac91b6309db923ce462cdcc9164c0db5d482b919a484faff1e0eaf6c4889",
+    "identical": false
+  },
+  "quiche.pc": {
+    "before": "faeb17178e0958d195ab859d658e8562d6d2100456df3a5943ec77ab8df4ebd9",
+    "current": "d151577aa058b90b4cb80afe81b85066f86eef379a2f2434d2c83e604f9fe9de",
+    "identical": false
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "abi": "FreeBSD:15:amd64",
+  "annotations": {
+    "FreeBSD_version": "1501000"
+  },
+  "arch": "freebsd:15:x86:64",
+  "categories": [
+    "net"
+  ],
+  "comment": "Savoury implementation of the QUIC transport protocol and HTTP/3",
+  "desc": "quiche is an implementation of the QUIC transport protocol and HTTP/3\nas specified by the IETF.\n\nIt provides a low level API for processing QUIC packets and handling\nconnection state. The application is responsible for providing I/O\n(e.g. sockets handling) as well as an event loop with support for timers.\n\nSee also: https://github.com/cloudflare/quiche",
+  "files": {
+    "/usr/local/bin/quiche-client": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0555",
+      "sum": "2$h7m1mzbepuaa5z8s8ymskd1u6gdcbdj9trkteeenp8187yndyswu4b34udg4b3m1mfgmu5qxaceu3se79pcaxq97mhs5bid4dsaz4gn",
+      "uname": "root"
+    },
+    "/usr/local/bin/quiche-server": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0555",
+      "sum": "2$93nbp5g4i3sqhf8y5un8nyo9s9q8gziisuqostp47rkebthbystikethja61unbktuz14g1wpdeqydqp5bztua8by1p6z1x1ks54gan",
+      "uname": "root"
+    },
+    "/usr/local/include/quiche.h": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0644",
+      "sum": "2$9jxsnc73xb5g48w73odjtdjzoj95tzmz1ewuythutxwmwz5xpaoxg3i58otfnf7hsfnzuruor8qr4qiefnzdp6x9x31r7psco64sj1n",
+      "uname": "root"
+    },
+    "/usr/local/lib/libquiche.a": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0644",
+      "sum": "2$rb35gd9f3zr5t9fd8q3ht1ffpc1f3qnt1j8cmesu4p3nzpnk94esofz1fy8nm63msq8w1hmmtajbytncro9pny8xsn5bd91ez6h91ky",
+      "uname": "root"
+    },
+    "/usr/local/lib/libquiche.so": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0700",
+      "sum": "2$ku66ezom1gq5btcmsikgz67us6fc4u7he1bmwztwtswmh5nzk9hgg6w96kf3eateycd9tnx5jcss4tnjsxk1cw1eh6wyyjbhcfm9dmb",
+      "symlink_target": "libquiche.so.0.24.5",
+      "uname": "root"
+    },
+    "/usr/local/lib/libquiche.so.0": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0700",
+      "sum": "2$ku66ezom1gq5btcmsikgz67us6fc4u7he1bmwztwtswmh5nzk9hgg6w96kf3eateycd9tnx5jcss4tnjsxk1cw1eh6wyyjbhcfm9dmb",
+      "symlink_target": "libquiche.so.0.24.5",
+      "uname": "root"
+    },
+    "/usr/local/lib/libquiche.so.0.24.5": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0644",
+      "sum": "2$bo63bbwxz7xqmsoszddeb5p8odaixsyz1oxp8ex4yjzsjya8mgccochd41agsuwi3jwxtram3abmkjortds94we8egthdpqd44a5zpn",
+      "uname": "root"
+    },
+    "/usr/local/libdata/pkgconfig/quiche.pc": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0644",
+      "sum": "2$tk6cxj8m6o9drep6xwpow9h44bpc5dfube1jdku7ierdsggq7tja7nyhd51cr8j17qzxu9z3ayq1rzep96ekamrieo1mjdza63689yn",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/quiche-0.24.5_11/BSD2CLAUSE": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0644",
+      "sum": "2$9uem8qy617fqd868i3hdibabqdcqsa3fpfkm1yxau6zhnmyjy3hrhn9eg9yyszem5aiarn4iq5fm1wmme6a9nytnroh3dq8rbb1xrzn",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/quiche-0.24.5_11/LICENSE": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0644",
+      "sum": "2$jbefmfhhyf6j5otrw83hded996hc5mbx94f9zzgsrx34ozofq9oerdjt8shdxm9x43sw46s6nj7pst3hgu9cwizayz3jcua66bsatyy",
+      "uname": "root"
+    },
+    "/usr/local/share/licenses/quiche-0.24.5_11/catalog.mk": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0644",
+      "sum": "2$a173xip7t8686fah37hfssesp3a37irsxqnnpamrq8r19fez9wsqnj91pttu1hf69fdgyju4b4atoocic4peoonkefiohtf3946bein",
+      "uname": "root"
+    },
+    "/usr/local/share/sbom/pc/quiche.pc": {
+      "gname": "wheel",
+      "mtime": 1796933919,
+      "perm": "0600",
+      "sum": "2$7it6kx79ratqdrnycb1tac3s7191w87o3tup5hha73xc17hyxhhufiqt3rhrkfazyixy5yzweaxqjj8jzzetxpu5und64xfy6uwjg9y",
+      "uname": "root"
+    }
+  },
+  "flatsize": 125771383,
+  "licenselogic": "single",
+  "licenses": [
+    "BSD2CLAUSE"
+  ],
+  "maintainer": "junho.choi@gmail.com",
+  "name": "quiche",
+  "options": {
+    "DOCS": "off",
+    "QLOG": "on"
+  },
+  "origin": "net/quiche",
+  "prefix": "/usr/local",
+  "scripts": {
+    "post-deinstall": "if ! /usr/sbin/service ldconfig restart >/dev/null; then\n\t\tif [ -z \"${INSTALL_AS_USER}\" ]; then\n\t\t\texit 1\n\t\tfi\n\tfi",
+    "post-install": "if ! /usr/sbin/service ldconfig restart >/dev/null; then\n\t\tif [ -z \"${INSTALL_AS_USER}\" ]; then\n\t\t\texit 1\n\t\tfi\n\tfi"
+  },
+  "shlibs_provided": [
+    "libquiche.so.0"
+  ],
+  "shlibs_required": [
+    "libc++.so.1",
+    "libc.so.7",
+    "libcxxrt.so.1",
+    "libgcc_s.so.1",
+    "libthr.so.3"
+  ],
+  "version": "0.24.5_11",
+  "www": "https://crates.io/crates/quiche"
+}

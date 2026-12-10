@@ -1,0 +1,150 @@
+{
+  "dnsdist-2.1.4.tar.xz": {
+    "bytes": 2376012,
+    "sha256": "9a9d3088716468a885bcf255ee5daf17673cf01ad67d6fa4be1bbab14b4da201"
+  },
+  "rust/crates/anstyle-1.0.14.crate": {
+    "bytes": 17787,
+    "sha256": "940b3a0ca603d1eade50a4846a2afffd5ef57a9feac2c0e2ec2e14f9ead76000"
+  },
+  "rust/crates/cc-1.2.66.crate": {
+    "bytes": 95653,
+    "sha256": "f5d6cac793997bd970000024b2934968efe83b382de4fdcf4fcb46b6ee4ad996"
+  },
+  "rust/crates/clap-4.6.1.crate": {
+    "bytes": 61836,
+    "sha256": "1ddb117e43bbf7dacf0a4190fef4d345b9bad68dfc649cb349e7d17d28428e51"
+  },
+  "rust/crates/clap_builder-4.6.0.crate": {
+    "bytes": 171122,
+    "sha256": "714a53001bf66416adb0e2ef5ac857140e7dc3a0c48fb28b2f10762fc4b5069f"
+  },
+  "rust/crates/clap_lex-1.1.0.crate": {
+    "bytes": 13470,
+    "sha256": "c8d4a3bb8b1e0c1050499d1815f5ab16d04f0959b233085fb31653fbfc9d98f9"
+  },
+  "rust/crates/codespan-reporting-0.13.1.crate": {
+    "bytes": 57424,
+    "sha256": "af491d569909a7e4dee0ad7db7f5341fef5c614d5b8ec8cf765732aba3cff681"
+  },
+  "rust/crates/cxx-1.0.196.crate": {
+    "bytes": 239675,
+    "sha256": "ac6f8908ed0826ab0aec7c8358a4de3a9b26c5ed391a5dc5135765d2fd1aa8fb"
+  },
+  "rust/crates/cxx-build-1.0.196.crate": {
+    "bytes": 99531,
+    "sha256": "6d8ae25c0ce72ac21a77b5deec4f49b452238ef97072f697dd6fd752b1355ecd"
+  },
+  "rust/crates/cxxbridge-cmd-1.0.196.crate": {
+    "bytes": 86970,
+    "sha256": "27d53791812143bd27f74ab6055f22e875f04c59bbef0ca03d714ebec6f6f484"
+  },
+  "rust/crates/cxxbridge-flags-1.0.196.crate": {
+    "bytes": 5427,
+    "sha256": "fd557619f7dc2252bf7373f6bec5600ce60a2b477e5b3b84eb4e074bb297795e"
+  },
+  "rust/crates/cxxbridge-macro-1.0.196.crate": {
+    "bytes": 72024,
+    "sha256": "7fe465fc5b9d0231ea141c4fae714a08f4f907855e1a7ca10cc90ab6c8b12ece"
+  },
+  "rust/crates/equivalent-1.0.2.crate": {
+    "bytes": 7419,
+    "sha256": "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
+  },
+  "rust/crates/find-msvc-tools-0.1.9.crate": {
+    "bytes": 31493,
+    "sha256": "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
+  },
+  "rust/crates/foldhash-0.2.0.crate": {
+    "bytes": 23329,
+    "sha256": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
+  },
+  "rust/crates/hashbrown-0.17.1.crate": {
+    "bytes": 155512,
+    "sha256": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
+  },
+  "rust/crates/indexmap-2.14.0.crate": {
+    "bytes": 104085,
+    "sha256": "d466e9454f08e4a911e14806c24e16fba1b4c121d1ea474396f396069cf949d9"
+  },
+  "rust/crates/itoa-1.0.18.crate": {
+    "bytes": 15935,
+    "sha256": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
+  },
+  "rust/crates/link-cplusplus-1.0.12.crate": {
+    "bytes": 8178,
+    "sha256": "7f78c730aaa7d0b9336a299029ea49f9ee53b0ed06e9202e8cb7db9bae7b8c82"
+  },
+  "rust/crates/proc-macro2-1.0.106.crate": {
+    "bytes": 59765,
+    "sha256": "8fd00f0bb2e90d81d1044c2b32617f68fcb9fa3bb7640c23e9c748e53fb30934"
+  },
+  "rust/crates/quote-1.0.46.crate": {
+    "bytes": 31628,
+    "sha256": "dfbc457d0c7a0759a614551b11a6409e5951f6c7537be1f1b7682b9ae9230368"
+  },
+  "rust/crates/ryu-1.0.23.crate": {
+    "bytes": 52823,
+    "sha256": "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
+  },
+  "rust/crates/scratch-1.0.9.crate": {
+    "bytes": 8170,
+    "sha256": "d68f2ec51b097e4c1a75b681a8bec621909b5e91f15bb7b840c4f2f7b01148b2"
+  },
+  "rust/crates/serde-1.0.228.crate": {
+    "bytes": 83652,
+    "sha256": "9a8e94ea7f378bd32cbbd37198a4a91436180c5bb472411e48b5ec2e2124ae9e"
+  },
+  "rust/crates/serde_core-1.0.228.crate": {
+    "bytes": 63111,
+    "sha256": "41d385c7d4ca58e59fc732af25c3983b67ac852c1a25000afe1175de458b67ad"
+  },
+  "rust/crates/serde_derive-1.0.228.crate": {
+    "bytes": 59605,
+    "sha256": "d540f220d3187173da220f885ab66608367b6574e925011a9353e4badda91d79"
+  },
+  "rust/crates/serde_yaml-0.9.34+deprecated.crate": {
+    "bytes": 65290,
+    "sha256": "6a8b1a1a2ebf674015cc02edccce75287f1a0130d394307b36743c2f5d504b47"
+  },
+  "rust/crates/shlex-2.0.1.crate": {
+    "bytes": 19332,
+    "sha256": "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
+  },
+  "rust/crates/strsim-0.11.1.crate": {
+    "bytes": 14266,
+    "sha256": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
+  },
+  "rust/crates/syn-2.0.118.crate": {
+    "bytes": 305533,
+    "sha256": "1b9ae57f904213ebb649ce6895b8a66c66f0203b9319718f69a5612a065b1422"
+  },
+  "rust/crates/termcolor-1.4.1.crate": {
+    "bytes": 18773,
+    "sha256": "06794f8f6c5c898b3275aebefa6b8a1cb24cd2c6c79397ab15774837a0bc5755"
+  },
+  "rust/crates/unicode-ident-1.0.24.crate": {
+    "bytes": 49298,
+    "sha256": "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
+  },
+  "rust/crates/unicode-width-0.2.2.crate": {
+    "bytes": 282768,
+    "sha256": "b4ac048d71ede7ee76d585517add45da530660ef4390e49b098733c6e897f254"
+  },
+  "rust/crates/unsafe-libyaml-0.2.11.crate": {
+    "bytes": 62101,
+    "sha256": "673aac59facbab8a9007c7f6108d11f63b603f7cabff99fabf650fea5c32b861"
+  },
+  "rust/crates/winapi-util-0.1.11.crate": {
+    "bytes": 13368,
+    "sha256": "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
+  },
+  "rust/crates/windows-link-0.2.1.crate": {
+    "bytes": 6133,
+    "sha256": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+  },
+  "rust/crates/windows-sys-0.61.2.crate": {
+    "bytes": 2517186,
+    "sha256": "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+  }
+}

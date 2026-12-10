@@ -1,0 +1,11 @@
+{
+  "config_h_sha256": "14b5c925b2f1468316a3bb4513d79dece0bdbc02d0c6ec5356102c03013f3a9e",
+  "openssl_version": "3.5.10",
+  "required_macros": [
+    "HAVE_TLS_PROVIDERS",
+    "OPENSSL_NO_ENGINE",
+    "HAVE_LIBSSL"
+  ],
+  "tls-libssl-engines": false,
+  "tls-libssl-providers": true
+}

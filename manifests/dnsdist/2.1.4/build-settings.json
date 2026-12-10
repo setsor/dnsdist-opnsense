@@ -1,0 +1,53 @@
+{
+  "build_depends": "/usr/local/lib/libatomic_ops.a:devel/libatomic_ops  py313-pyyaml>0:devel/py-pyyaml@py313  boost-libs>0:devel/boost-libs rust>=1.99.0:lang/rust meson:devel/meson ninja:devel/ninja pkgconf>=1.3.0_1:devel/pkgconf /usr/local/bin/python3.13:lang/python313 /usr/local/lib/libcrypto.so.17:security/openssl",
+  "compile_flags": {
+    "CC": "cc",
+    "CFLAGS": "-O2 -pipe  -fstack-protector-strong -isystem /usr/local/include -fno-strict-aliasing",
+    "CPPFLAGS": "-isystem /usr/local/include",
+    "CXX": "c++",
+    "CXXFLAGS": "-O2 -pipe -fstack-protector-strong -isystem /usr/local/include -fno-strict-aliasing   -isystem /usr/local/include",
+    "LDFLAGS": "-Wl,-rpath,/usr/local/lib",
+    "RUSTFLAGS": ""
+  },
+  "lib_depends": "libnghttp2.so:www/libnghttp2  libquiche.so:net/quiche  libre2.so:devel/re2  libsodium.so:security/libsodium libcdb.so:databases/tinycdb libgnutls.so:security/gnutls liblmdb0.so:databases/lmdb0 libedit.so.0:devel/libedit liblua-5.4.so:lang/lua54",
+  "make_conf_sha256": "0e5b33643dc332cf533f5f12724b02499481f275ac10b9ad9738cc4066acaf3e",
+  "meson_args": [
+    "--bindir=/usr/local/sbin",
+    "--sysconfdir=/usr/local/etc/dnsdist",
+    "-Ddns-over-http3=enabled",
+    "-Ddns-over-https=enabled",
+    "-Ddns-over-quic=enabled",
+    "-Ddns-over-tls=enabled",
+    "-Ddnscrypt=enabled",
+    "-Dlibcap=disabled",
+    "-Dlibsodium=enabled",
+    "-Dquiche=enabled",
+    "-Dre2=enabled",
+    "-Dsystemd-service=disabled",
+    "-Dxsk=disabled",
+    "-Dyaml=enabled",
+    "-Dcdb=enabled",
+    "-Ddnstap=disabled",
+    "-Dtls-gnutls=enabled",
+    "-Dipcipher=enabled",
+    "-Dlmdb=enabled",
+    "-Dlua=lua",
+    "-Dlibcrypto=enabled",
+    "-Dtls-libssl=enabled",
+    "-Dlibcrypto-path=/usr/local",
+    "-Dtls-libssl-engines=true",
+    "-Dsnmp=disabled"
+  ],
+  "options": [
+    "CDB",
+    "GNUTLS",
+    "IPCIPHER",
+    "LMDB",
+    "LMDB0",
+    "LUA",
+    "OPENSSL"
+  ],
+  "pkgname": "dnsdist-2.1.4",
+  "ports_ref": "85430c0b270b7246bc1e37020c64cac5a8273614",
+  "private_pkg_config_path": "/usr/local/libdata/pkgconfig,/usr/local/lmdb0/libdata/pkgconfig"
+}

@@ -1,0 +1,76 @@
+{
+  "added_packages": [
+    "dnsdist"
+  ],
+  "changed_existing_packages": [],
+  "evidence_sha256": "e05fdd3366c13c94c63b66ed158e3200333ce8877c2b549eb859ff77e9f99433",
+  "installed_dnsdist_sha256": "81c5a60001892c186b1038dbd65660b3ea801335733a672c75b0231a196fc0ec",
+  "loaded_quiche_sha256": "06537ed5ebae87424bd422b141d5ddcb16b7f2d2488d9edcd179face7ddaaaa5",
+  "package_inventory_after": 190,
+  "package_inventory_before": 189,
+  "production_authorized": false,
+  "protocols": {
+    "DoH2-GET": {
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "http_status": 200,
+      "http_version": "2",
+      "id": 0,
+      "tls_verified": true,
+      "ttl": 60
+    },
+    "DoH2-POST": {
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "http_status": 200,
+      "http_version": "2",
+      "id": 0,
+      "tls_verified": true,
+      "ttl": 60
+    },
+    "DoH3-GET": {
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "id": 0,
+      "ttl": 60
+    },
+    "DoH3-POST": {
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "id": 0,
+      "ttl": 60
+    },
+    "DoQ": {
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "id": 0,
+      "ttl": 60
+    },
+    "DoT": {
+      "alpn": "dot",
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "id": 5139,
+      "tls_verified": true,
+      "tls_version": "TLSv1.3",
+      "ttl": 60
+    },
+    "TCP": {
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "id": 5138,
+      "ttl": 60
+    },
+    "UDP": {
+      "answer": "192.0.2.42",
+      "bytes": 42,
+      "id": 5137,
+      "ttl": 60
+    }
+  },
+  "removed_packages": [],
+  "service_enabled": false,
+  "source": "B15R2",
+  "status": "VALIDATED_DEV_INSTALLATION",
+  "tls_verification_scope": "remote test markers for all six encrypted protocol cases; structured DoQ/DoH3 result records do not separately store tls_verified"
+}

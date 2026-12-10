@@ -1,0 +1,37 @@
+[
+  {
+    "path": "dnsdist-lua-bindings-protobuf.cc",
+    "post_sha256": "ec10c3f4aef7a9324b328f698d0623d74a17f51e34c44f72969ac86881c8790e",
+    "pre_sha256": "e9ac52dcf54323534295ace3c2261d80042f0ebf295efe94cac3c6997b3a5794",
+    "upstream_git_blob": "26a31e768257be2dee64d68ab082e93745da27cc",
+    "upstream_source": "pdns/dnsdistdist/dnsdist-lua-bindings-protobuf.cc"
+  },
+  {
+    "path": "dnsdist-lua-inspection.cc",
+    "post_sha256": "b4d9e81249d4d895d108f971ab132e2235b7e64cdb88222182d8e86c5ca082e3",
+    "pre_sha256": "e8f4b394495598c1c05bb7dc5a489382267b2229a30b1b965b9a977f4807cfc5",
+    "upstream_git_blob": "9798064054f86c484c5917812ecec5cb50a2623c",
+    "upstream_source": "pdns/dnsdistdist/dnsdist-lua-inspection.cc"
+  },
+  {
+    "path": "dnsdist.cc",
+    "post_sha256": "97212574814a3e29652340e9934be10287f800c8480734c0ac104d5477a4fa97",
+    "pre_sha256": "b6ecfbad860b6368eae85db7b1fe4e2f1d2ce3a867cf392c7ca864c17292eba6",
+    "upstream_git_blob": "8e1f30351036988d71518db5e25e7789a3656083",
+    "upstream_source": "pdns/dnsdistdist/dnsdist.cc"
+  },
+  {
+    "path": "meson/libcrypto/meson.build",
+    "post_sha256": "6da25a2ac6d42712ccbc2c272a48b92dc1d393765ffc728cb216820c80e5039b",
+    "pre_sha256": "4b892c68b0eb53ecb9d9d7d2ffdf0ae260fd406d251d6cb694068c7dc9400d01",
+    "upstream_git_blob": "85d1348da2c5cd3038cbb818dcc540d4985f823e",
+    "upstream_source": "pdns/dnsdistdist/meson/libcrypto/meson.build"
+  },
+  {
+    "path": "misc.cc",
+    "post_sha256": "1575043d8c745a521db32b5af140ce4ca4233af9abdbd1f9845a6cdc9f0b4d3c",
+    "pre_sha256": "8efec856e48e781fb21c9690f97fdb68dd2862f10ff8bdb0840b935b427c8ac2",
+    "upstream_git_blob": "41caaec756d7e42cf3f93d61257fa069b168d2d7",
+    "upstream_source": "pdns/misc.cc"
+  }
+]

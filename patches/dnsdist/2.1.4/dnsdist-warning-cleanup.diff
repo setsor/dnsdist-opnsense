@@ -1,0 +1,99 @@
+--- a/dnsdist-lua-bindings-protobuf.cc
++++ b/dnsdist-lua-bindings-protobuf.cc
+@@ -138,8 +138,8 @@
+     return std::shared_ptr<RemoteLoggerInterface>(new RemoteLogger(ComboAddress(remote), timeout ? *timeout : 2, maxQueuedEntries ? (*maxQueuedEntries * 100) : 10000, reconnectWaitTime ? *reconnectWaitTime : 1, client));
+   });
+ 
++#ifdef HAVE_FSTRM
+   luaCtx.writeFunction("newFrameStreamUnixLogger", [client, configCheck]([[maybe_unused]] const std::string& address, [[maybe_unused]] std::optional<LuaAssociativeTable<unsigned int>> params) {
+-#ifdef HAVE_FSTRM
+     if (client || configCheck) {
+       return std::shared_ptr<RemoteLoggerInterface>(nullptr);
+     }
+@@ -162,13 +162,15 @@
+     }
+ 
+     return std::shared_ptr<RemoteLoggerInterface>(new FrameStreamLogger(AF_UNIX, address, !client, options));
++  });
+ #else
++  luaCtx.writeFunction("newFrameStreamUnixLogger", [](const std::string&, std::optional<LuaAssociativeTable<unsigned int>>) {
+     throw std::runtime_error("fstrm support is required to build an AF_UNIX FrameStreamLogger");
++  });
+ #endif /* HAVE_FSTRM */
+-  });
+-
++
++#if defined(HAVE_FSTRM) && defined(HAVE_FSTRM_TCP_WRITER_INIT)
+   luaCtx.writeFunction("newFrameStreamTcpLogger", [client, configCheck]([[maybe_unused]] const std::string& address, [[maybe_unused]] std::optional<LuaAssociativeTable<unsigned int>> params) {
+-#if defined(HAVE_FSTRM) && defined(HAVE_FSTRM_TCP_WRITER_INIT)
+     if (client || configCheck) {
+       return std::shared_ptr<RemoteLoggerInterface>(nullptr);
+     }
+@@ -191,10 +193,12 @@
+     }
+ 
+     return std::shared_ptr<RemoteLoggerInterface>(new FrameStreamLogger(AF_INET, address, !client, options));
++  });
+ #else
++  luaCtx.writeFunction("newFrameStreamTcpLogger", [](const std::string&, std::optional<LuaAssociativeTable<unsigned int>>) {
+     throw std::runtime_error("fstrm with TCP support is required to build an AF_INET FrameStreamLogger");
++  });
+ #endif /* HAVE_FSTRM */
+-  });
+ 
+   luaCtx.registerFunction<std::string (std::shared_ptr<RemoteLoggerInterface>::*)() const>("toString", [](const std::shared_ptr<RemoteLoggerInterface>& logger) {
+     if (logger) {
+--- a/dnsdist-lua-inspection.cc
++++ b/dnsdist-lua-inspection.cc
+@@ -989,7 +989,7 @@
+   luaCtx.registerFunction<void (std::shared_ptr<DynBlockRulesGroup>::*)(LuaArray<uint8_t>, double, unsigned int, const std::string&, unsigned int, size_t, std::optional<DNSAction::Action>, std::optional<double>, DynamicActionOptionalParameters)>("setAllowedRCodesRatio", [](std::shared_ptr<DynBlockRulesGroup>& group, LuaArray<uint8_t> rcodes, double ratio, unsigned int seconds, const std::string& reason, unsigned int blockDuration, size_t minimumNumberOfResponses, std::optional<DNSAction::Action> action, std::optional<double> warningRatio, DynamicActionOptionalParameters optionalParameters) {
+     if (group) {
+       std::unordered_set<uint8_t> allowed;
+-      for (const auto rcode : rcodes) {
++      for (const auto& rcode : rcodes) {
+         allowed.insert(rcode.second);
+       }
+       DynBlockRulesGroup::DynBlockAllowedRCodesRatioRule rule(std::move(allowed), reason, blockDuration, ratio, warningRatio ? *warningRatio : 0.0, seconds, action ? *action : DNSAction::Action::None, minimumNumberOfResponses);
+--- a/dnsdist.cc
++++ b/dnsdist.cc
+@@ -2764,7 +2764,9 @@
+ 
+ static void setupLocalSocket(ClientState& clientState, const ComboAddress& addr, int& socket, bool tcp, bool warn, const std::shared_ptr<const Logr::Logger>& logger)
+ {
++#if defined(TCP_FASTOPEN) && defined(TCP_FASTOPEN_KEY)
+   const auto& immutableConfig = dnsdist::configuration::getImmutableConfiguration();
++#endif
+   static bool s_warned_ipv6_recvpktinfo = false;
+   (void)warn;
+   socket = SSocket(addr.sin4.sin_family, !tcp ? SOCK_DGRAM : SOCK_STREAM, 0);
+--- a/meson/libcrypto/meson.build
++++ b/meson/libcrypto/meson.build
+@@ -22,12 +22,12 @@
+   dep_libcrypto = dependency('libcrypto', required: false)
+ else
+   ssldirs = [opt_libcrypto_path]
++  message('Using explicitly requested libcrypto path: ' + opt_libcrypto_path)
+ endif
+ 
+ if not dep_libcrypto.found()
+-  warning('Could not find the libcrypto dependency, going to try to find it manually')
+-
+   if ssldirs.length() == 0
++    warning('Could not find the libcrypto dependency, going to try to find it manually')
+     # Could not find libcrypto through pkg-config and no custom directory was passed to
+     # find the library and its headers, so try to find it in some default locations.
+     ssldirs = [
+--- a/misc.cc
++++ b/misc.cc
+@@ -1276,7 +1276,11 @@
+   return 0;
+ }
+ 
++#ifdef __linux__
+ uint64_t tcpErrorStats(const std::string& label)
++#else
++uint64_t tcpErrorStats(const std::string&)
++#endif
+ {
+ #ifdef __linux__
+   ifstream ifs("/proc/net/netstat");
