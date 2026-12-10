@@ -4,7 +4,7 @@ Unofficial dnsdist builds and compatibility packages for OPNsense / FreeBSD 15 a
 
 > **Not an official PowerDNS or OPNsense distribution.** Validate the target ABI, installed shared libraries and configuration before changing a production DNS service. Back up the previous package and configuration.
 
-## Latest release — dnsdist 2.1.3
+## Latest stable release — dnsdist 2.1.3
 
 **[Download dnsdist 2.1.3 for OPNsense / FreeBSD 15 amd64](https://github.com/setsor/dnsdist-opnsense/releases/tag/v2.1.3-opnsense-freebsd15-amd64)**
 
@@ -47,7 +47,18 @@ On **2026-12-09**, the Quiche 0.24.5 development candidate completed the selecte
 
 On **2026-12-10**, dnsdist 2.1.4 and project Quiche 0.24.5_11 were validated and installed on OPNsense **26.7.11 / FreeBSD 15.1-RELEASE-p8 amd64** DEV. All eight DNS protocol cases passed (UDP, TCP, DoT, DoQ, DoH2 GET/POST and DoH3 GET/POST); all 99 runtime library hashes matched. DNSdist uses the official OPNsense OpenSSL ABI 17, with Providers enabled and ENGINE disabled. DNSTAP is disabled in this profile. DNSdist compiler/configure/stage QA warnings: zero. Quiche R4 includes compiler-family probe diagnostics; raw logs are not warning-free.
 
-**[Read the B14/B15 validation, compatibility limits and build provenance](DNSDIST-B14-B15-VALIDATION.md).** See [build instructions](build/dnsdist/2.1.4/BUILD.md) and [package SHA-256 values](manifests/dnsdist/2.1.4/SHA256SUMS). This is a source/provenance checkpoint for a DEV-validated candidate; binary release assets are not yet published, and the production upgrade has not been performed. The prior 2.1.3 release remains available.
+**[Read the B14/B15 validation, compatibility limits and build provenance](DNSDIST-B14-B15-VALIDATION.md).** See [build instructions](build/dnsdist/2.1.4/BUILD.md) and [package SHA-256 values](manifests/dnsdist/2.1.4/SHA256SUMS). The DEV-validated candidate is now available as a public pre-release. Production configuration validation and migration remain pending. The 2.1.3 stable release is unchanged.
+
+## Public pre-release — dnsdist 2.1.4 RC1
+
+**[Download RC1 for OPNsense 26.7.11 amd64](https://github.com/setsor/dnsdist-opnsense/releases/tag/v2.1.4-opnsense-26.7.11-amd64-rc1)**
+
+Published **2026-12-10 23:00:50 UTC (2026-12-11 01:00:50 EET)**. Seven uploaded assets were verified against the recorded sizes and SHA-256 digests. The release includes the two DEV-tested packages, original source inputs, source provenance and the source/notice supplement. The B15-R5 mechanical notice inventory is complete (381 source archives inspected, 394 source/build-control members verified, 228 Cargo graph entries located; no remaining flagged notice exceptions). This is not a legal certification or an independent reproducible-build result.
+
+- [Publication record and all seven asset digests](manifests/dnsdist/2.1.4/rc1-publication.json)
+- [Current release and deployment state](manifests/dnsdist/2.1.4/release-state.json)
+
+**Pre-release only.** Production deployment has not been authorized or performed; DNSTAP and ENGINE are disabled in this build. The October 2.1.3 package remains the latest stable published release, and the November Poudriere build remains the documented production baseline.
 
 ## Previous release — dnsdist 2.1.2
 
@@ -69,6 +80,6 @@ Historical documentation:
 - dnsdist documentation: [dnsdist.org](https://dnsdist.org/)
 - FreeBSD package origin: `dns/dnsdist`
 
-The latest release assets are published, and the package SHA256 was verified against GitHub's asset digest.
+The stable and RC1 packages are published separately. Verify the SHA-256 digests for the exact release assets before installation.
 
 Keep live `dnsdist.conf`, private network details, secrets and certificates out of GitHub.

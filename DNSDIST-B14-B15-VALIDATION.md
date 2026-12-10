@@ -25,4 +25,12 @@ See [package checksums](manifests/dnsdist/2.1.4/SHA256SUMS), [dnsdist manifest](
 
 This profile uses official OPNsense OpenSSL packages (ABI 17), not the historical FreeBSD BASE OpenSSL ABI 35 build. OpenSSL ENGINE support is disabled, Providers enabled. DNSTAP/FrameStream is disabled in this profile, whereas the previous 2.1.3 build included it. DNSCrypt and the eight tested protocol cases remain enabled. Do not assume compatibility with an arbitrary configuration, another release/architecture, or use of DNSTAP or ENGINE. Review effective config including includes, verify target runtime library identities, and back up package archives and configuration before deployment. Load, endurance, full feature and independently reproducible binary tests are not claimed.
 
-The repository checkpoint provides source deltas and provenance; publication of binary release assets also requires review of complete corresponding source and redistribution notices (including bundled Rust and BoringSSL components). Raw private logs, configuration files, keys and certificates are not included.
+The repository checkpoint provides source deltas and provenance. The source and notice inspection performed for RC1 is recorded below. Raw private logs, configuration files, keys and certificates are not included.
+
+## B15-R5 — public RC1 publication (2026-12-11 EET)
+
+The [RC1 pre-release](https://github.com/setsor/dnsdist-opnsense/releases/tag/v2.1.4-opnsense-26.7.11-amd64-rc1) was published at 2026-12-10T23:00:50Z from the immutable source checkpoint `6124f0a6da7d06b1ec16b2d591c0c34ab7b2b034`. GitHub release ID 477372371; seven uploaded assets with matching recorded sizes and SHA-256 digests. The original six assets are unchanged. The additional `source-notices.zip` has SHA-256 `d4fecdfa62e3933d82972e0d34c9517977b6ccda442ea3627268932bb6d34b89`.
+
+B15-R2 inspected 381/381 upstream archives, verified 394/394 source/build-control members and located 228/228 Cargo graph entries. B15-R5 authenticated the `relative-path 1.9.3` crate's original VCS revision, verified the two intended B13 patch postimages, and added the original MIT and Apache-2.0 workspace license texts. The mechanical notice inventory has zero remaining flagged exceptions. The notice closure is an identity/inventory check, not a legal certification or a claim that the binaries have been independently reproduced.
+
+See the [machine-readable publication record](manifests/dnsdist/2.1.4/rc1-publication.json). Production remains unchanged; effective configuration validation and migration approval are pending. The 2.1.3 stable release remains unchanged.

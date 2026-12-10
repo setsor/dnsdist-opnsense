@@ -1,0 +1,92 @@
+{
+  "stage": "B15_R5_RC1_PUBLISHED",
+  "release": {
+    "id": 477372371,
+    "tag": "v2.1.4-opnsense-26.7.11-amd64-rc1",
+    "url": "https://github.com/setsor/dnsdist-opnsense/releases/tag/v2.1.4-opnsense-26.7.11-amd64-rc1",
+    "published_at": "2026-12-10T23:00:50Z",
+    "prerelease": true,
+    "draft": false,
+    "source_commit": "6124f0a6da7d06b1ec16b2d591c0c34ab7b2b034"
+  },
+  "assets": [
+    {
+      "name": "dnsdist-2.1.4.pkg",
+      "bytes": 3594063,
+      "sha256": "48b231a2354213d3c12a05f78b84d206b27612e427269f4f68c802d0eaf3d958",
+      "asset_id": 862488452
+    },
+    {
+      "name": "quiche-0.24.5_11.pkg",
+      "bytes": 25626112,
+      "sha256": "bbf7f05861d57cc703ccf85d7ee4adb194770851aa1e3610ff76e350c1411408",
+      "asset_id": 862488450
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 1946,
+      "sha256": "44b08b66442359e7a689cb6a82f9921d2baaa8b96149365ef58cd6afd55b026f",
+      "asset_id": 862488455
+    },
+    {
+      "name": "source-provenance.zip",
+      "bytes": 615939,
+      "sha256": "3fd60021e84afa5179988ed5295416118392b5c352e9e723d1b73cb496e541bc",
+      "asset_id": 862488456
+    },
+    {
+      "name": "source-inputs.tar",
+      "bytes": 119275520,
+      "sha256": "effb43fdd142f79fdcdec7ba3227c7272412509d88b465640ae7fc7fec43df30",
+      "asset_id": 862488458
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 428,
+      "sha256": "ba3b4ab7c537bb95ff1d0c986ec0e947d5b6f68d887ca1a17370f4e6e56e1424",
+      "asset_id": 862488524
+    },
+    {
+      "name": "source-notices.zip",
+      "bytes": 4230307,
+      "sha256": "d4fecdfa62e3933d82972e0d34c9517977b6ccda442ea3627268932bb6d34b89",
+      "asset_id": 862723662
+    }
+  ],
+  "verification": {
+    "method": "GitHub API asset state, size and digest matched against validated runner expectations and R5 notice archive; no new binary download",
+    "original_assets_unchanged": true,
+    "all_seven_assets_match": true,
+    "stable_tag": "v2.1.3-opnsense-freebsd15-amd64"
+  },
+  "source_notice_review": {
+    "status": "INVENTORY_COMPLETE",
+    "r2_upstream_archives": 381,
+    "r2_source_input_members": 394,
+    "r2_cargo_graph_entries": 228,
+    "r5_remaining_flagged_exceptions": 0,
+    "exception_resolved": {
+      "project": "quiche",
+      "graph": "test",
+      "crate": "relative-path",
+      "version": "1.9.3",
+      "license": "MIT OR Apache-2.0",
+      "upstream_commit": "6d267fbd85b257e4416c9f020131c6da168e1d3d",
+      "crate_sha256": "ba39f3699c378cd8970968dcbff9c43159ea4cfbd88d43c00b22f2ef10a435d2",
+      "b13_postimages_verified": 2,
+      "closure_sha256": "cf4c887ae933e63215d9055b2f640acf78c2e384d25a23d2aed2c5e150855a2f"
+    },
+    "legal_certification": false,
+    "independent_binary_reproduction": false
+  },
+  "production": {
+    "changes": "NONE",
+    "effective_config_validated": false,
+    "upgrade_performed": false,
+    "deployment_authorized": false
+  },
+  "private_evidence": {
+    "r5_result_sha256": "0f0c44272659a56ff4eb7252543990d3f856111a37cb1242c66650cfce170e69",
+    "r5_evidence_zip_sha256": "582498698d7c6028c9b35ab5a73be199329ba35f1fa0c832c9ed26e1076deb6b"
+  }
+}

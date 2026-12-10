@@ -1,6 +1,6 @@
 {
   "base": "15.1-RELEASE-p8",
-  "binary_release_status": "pending publication and source-distribution review",
+  "binary_release_status": "published public RC1 pre-release; mechanical source/notice inventory complete",
   "dev_installation_evidence_sha256": "e05fdd3366c13c94c63b66ed158e3200333ce8877c2b549eb859ff77e9f99433",
   "dev_installation_validated": true,
   "dev_official_runtime_files_match": 98,
@@ -12,8 +12,8 @@
   "dnsdist_installed_on_dev": true,
   "dnstap": "off",
   "engines": "off",
-  "github_checkpoint": "source and evidence summary only",
-  "github_published": false,
+  "github_checkpoint": "B15-R5 public pre-release; immutable source checkpoint 6124f0a",
+  "github_published": true,
   "official_build_and_runtime_packages": 45,
   "official_runtime_packages": 17,
   "packages": {
@@ -49,9 +49,31 @@
   "providers": "on",
   "quiche_installed_on_dev": true,
   "quiche_probe_warning_lines": 36,
-  "release_authorized": false,
+  "release_authorized": true,
   "runtime_files": 99,
   "source_stage": "B14R4AR1",
-  "stage": "B15R3_DEV_VALIDATED_RELEASE_CANDIDATE",
-  "target": "OPNsense 26.7.11 (amd64)"
+  "stage": "B15_R5_RC1_PUBLISHED",
+  "target": "OPNsense 26.7.11 (amd64)",
+  "release_authorization_scope": "RC1 pre-release publication only; not production deployment or stable release",
+  "github_release": {
+    "id": 477372371,
+    "tag": "v2.1.4-opnsense-26.7.11-amd64-rc1",
+    "url": "https://github.com/setsor/dnsdist-opnsense/releases/tag/v2.1.4-opnsense-26.7.11-amd64-rc1",
+    "published_at": "2026-12-10T23:00:50Z",
+    "prerelease": true,
+    "draft": false,
+    "source_commit": "6124f0a6da7d06b1ec16b2d591c0c34ab7b2b034",
+    "asset_count": 7,
+    "publication_record": "rc1-publication.json"
+  },
+  "source_notice_review": {
+    "status": "INVENTORY_COMPLETE",
+    "upstream_archives_inspected": 381,
+    "source_input_members_verified": 394,
+    "cargo_graph_entries_located": 228,
+    "remaining_flagged_notice_exceptions": 0,
+    "legal_certification": false,
+    "independent_binary_reproduction": false
+  },
+  "next_stage": "B16_PRODUCTION_EFFECTIVE_CONFIG_VALIDATION"
 }
