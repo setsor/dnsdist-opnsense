@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-11",
+  "status": "PRODUCTION_CORE_PASS",
+  "target": "OPNsense 26.7.11 (amd64)",
+  "base": "15.1-RELEASE-p8",
+  "source_commit": "6124f0a6da7d06b1ec16b2d591c0c34ab7b2b034",
+  "rc1_tag": "v2.1.4-opnsense-26.7.11-amd64-rc1",
+  "installed_packages": {
+    "dnsdist": {
+      "bytes": 3594063,
+      "sha256": "48b231a2354213d3c12a05f78b84d206b27612e427269f4f68c802d0eaf3d958",
+      "version": "2.1.4"
+    },
+    "quiche": {
+      "bytes": 25626112,
+      "sha256": "bbf7f05861d57cc703ccf85d7ee4adb194770851aa1e3610ff76e350c1411408",
+      "version": "0.24.5_11"
+    }
+  },
+  "evidence_review": "Uploaded ZIP CRCs checked, each embedded top-level report matched the separately supplied TXT byte-for-byte, and B16 result continuity with B17-R3 verified. B17 installation and B18 archives contain the runner report only; no independent appliance access or native step logs.",
+  "private_evidence_digests": {
+    "b16_r2": {
+      "report_sha256": "cf8c2af11d64a2ffe65471d88037c3889db0d6efc7a1c3daae301d7ef5b73bc4",
+      "archive_sha256": "277732352549f06987c94fb9592f2006d984b1f7068fe1acc00c7955312acae2",
+      "result_json_sha256": "fa61d2aeb0a687107e4a89ded5cb4785749622884ea25eab20a14fd432595e61"
+    },
+    "b17_r3": {
+      "report_sha256": "56283f96d32a6f79f29256e394b72f3474f38aee8da78d196aabb9d211bf6781",
+      "archive_sha256": "0cb34a081892148b23dce41ebb9ba4dd385e3a898f4e6651c331ca52bce94f9d",
+      "summary_json_sha256": "0ee798813a5a4d906a7e525c54b04651f97808caabbb7a8770db0880b4822df6"
+    },
+    "b17_install": {
+      "report_sha256": "fb417896e4cc8ea18ea9381fc3f3db05da4c9ea2bed9c7c3f9ff12efae60f72d",
+      "archive_sha256": "f00f411e76270e322453b01f98f6e24e3631e4f6153044dc0991ef55998c1717"
+    },
+    "b18": {
+      "report_sha256": "c2f2357cf6dc8aab26a5cecb92f9966d8e44bfff795efeee9a49af5d076f58c6",
+      "archive_sha256": "174c135f16b497fddc1879ced674b03d8afaa92836c04071ff845fcc37b2c2f8"
+    }
+  },
+  "b16": {
+    "status": "STARTUP_CONFIG_CHECK_PASS",
+    "production_runtime_files": 98,
+    "production_runtime_packages": 17,
+    "dev_runtime_files": 99,
+    "dev_runtime_packages": 17,
+    "exact_persistent_config_tested": true,
+    "network_disabled_jail": true,
+    "exit_code": 0,
+    "diagnostics": "NONE",
+    "production_unchanged": true,
+    "dev_permanent_installation_unchanged": true,
+    "live_tls_bind_backend_and_runtime_console_state_not_validated": true
+  },
+  "b17_backup": {
+    "status": "ROLLBACK_ARTIFACTS_VERIFIED",
+    "dnsdist_version": "2.1.3",
+    "quiche_version": "0.24.5_10",
+    "dnsdist_payload_entries": 11,
+    "quiche_payload_entries": 13,
+    "old_runtime_files_verified": 100,
+    "configuration_backup": "PASS",
+    "sqlite_integrity": "PASS",
+    "sqlite_inventory_packages": 228,
+    "independent_package_copies": 2,
+    "rollback_reinstall_rehearsal": "NOT_COMPLETED",
+    "database_restore": "NOT_PERFORMED",
+    "backup_artifacts_not_public": true
+  },
+  "b17_install": {
+    "status": "PRODUCTION_MIGRATION_PASS",
+    "authorization": "operator executed explicit -Install switch",
+    "verified_new_and_rollback_archives": 4,
+    "preflight": "PASS",
+    "active_config_unchanged": true,
+    "package_payload_check": "PASS",
+    "package_dependency_check": "PASS",
+    "loader_check": "PASS",
+    "other_package_inventory_unchanged": true,
+    "configuration_check": "PASS",
+    "service_start": "PASS",
+    "listeners": "PASS",
+    "udp": "PASS",
+    "tcp": "PASS",
+    "rollback": "NOT_NEEDED",
+    "dev_action": "NONE",
+    "exit_code": 0
+  },
+  "b18": {
+    "status": "PRODUCTION_CORE_PASS",
+    "package_and_executable_identities": "PASS",
+    "configuration_unchanged": true,
+    "listener_set_comparison": "PASS",
+    "process_postcheck": "PASS",
+    "plain_dns_pass": 8,
+    "plain_dns_refused": 2,
+    "plain_dns_refused_rcode": 5,
+    "ipv6_listener_records_unclassified": 6,
+    "router_local_lan_vlan_probes": "PASS",
+    "loopback_ipv4_ipv6": "PASS",
+    "windows_client_default_transport": "PASS",
+    "windows_client_tcp": "PASS",
+    "encrypted_frontends": "NOT_LISTENING_ON_SELECTED_STANDARD_PORTS",
+    "live_tls_certificate_authentication": "NOT_TESTED",
+    "full_lan_vlan_regression": "NOT_PERFORMED",
+    "external_wan_access": "NOT_TESTED",
+    "package_transaction": "NONE",
+    "service_action": "NONE",
+    "exit_code": 0
+  },
+  "operating_decision": {
+    "encrypted_frontends": "KEEP_DISABLED_IN_CURRENT_PRODUCTION_CONFIGURATION",
+    "reason": "Existing local plain DNS architecture is sufficient. HTTPS port already used by another service; external recursion is not intended. Do not change listener, proxy or firewall configuration solely to enable unused encrypted transports.",
+    "dev_encrypted_protocol_tests_retained": true
+  },
+  "next_version": {
+    "preferred_profile": "EVALUATE_QUICHE_FREE_BUILD",
+    "status": "PLANNED_NOT_IMPLEMENTED",
+    "condition": "DoQ and DoH3 remain unnecessary",
+    "meson_options": [
+      "-Ddns-over-quic=disabled",
+      "-Ddns-over-http3=disabled",
+      "-Dquiche=disabled"
+    ],
+    "ports_change": "Remove unconditional libquiche.so:net/quiche dependency from the selected profile, verify package metadata and runtime linkage.",
+    "retain_dot_doh2_if_desired": true,
+    "remove_installed_quiche_only_after_reverse_dependency_and_loader_checks": true,
+    "no_current_rebuild": true
+  },
+  "publication": {
+    "rc1_prerelease": true,
+    "stable_promotion": "NOT_PERFORMED",
+    "latest_stable_tag": "v2.1.3-opnsense-freebsd15-amd64",
+    "assets_unchanged": true
+  },
+  "limitations": [
+    "Production core checks are not a full feature, security, endurance, load or independent rebuild qualification.",
+    "No rollback reinstall rehearsal succeeded; no database restore attempted.",
+    "No live encrypted-DNS or complete LAN/VLAN/IPv6 regression claimed.",
+    "A REFUSED response from a router-local probe does not establish external WAN policy."
+  ]
+}

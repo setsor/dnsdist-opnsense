@@ -41,13 +41,13 @@ The new local dnsdist package SHA256 is `76ae940d3cdb14c4fa135346bdd7b1753b3ce2d
 
 On **2026-12-09**, the Quiche 0.24.5 development candidate completed the selected Rust test and release builds with **zero compiler warnings**, 983/983 Rust tests, six supplemental dependency probes and three HTTP/3 smoke tests. The release artifacts matched the prior G7B baseline byte-for-byte, and the cumulative patch was replayed against an independently prepared FreeBSD port with matching source and executable-mode ledgers.
 
-**[Read the B13 validation record, cumulative source patch and build provenance](QUICHE-B13-VALIDATION.md).** This is a development checkpoint, not a new binary release. Integration with dnsdist 2.1.4 has since been validated on OPNsense 26.7.11 DEV (see the next checkpoint); the published dnsdist 2.1.3 release and production deployment are unchanged.
+**[Read the B13 validation record, cumulative source patch and build provenance](QUICHE-B13-VALIDATION.md).** This is a development checkpoint, not a new binary release. Integration with dnsdist 2.1.4 has since been validated on OPNsense 26.7.11 DEV (see the next checkpoint); at the B13 checkpoint the published dnsdist 2.1.3 release and production deployment were unchanged.
 
 ## December 2026 development checkpoint — dnsdist 2.1.4 / Quiche 0.24.5_11
 
 On **2026-12-10**, dnsdist 2.1.4 and project Quiche 0.24.5_11 were validated and installed on OPNsense **26.7.11 / FreeBSD 15.1-RELEASE-p8 amd64** DEV. All eight DNS protocol cases passed (UDP, TCP, DoT, DoQ, DoH2 GET/POST and DoH3 GET/POST); all 99 runtime library hashes matched. DNSdist uses the official OPNsense OpenSSL ABI 17, with Providers enabled and ENGINE disabled. DNSTAP is disabled in this profile. DNSdist compiler/configure/stage QA warnings: zero. Quiche R4 includes compiler-family probe diagnostics; raw logs are not warning-free.
 
-**[Read the B14/B15 validation, compatibility limits and build provenance](DNSDIST-B14-B15-VALIDATION.md).** See [build instructions](build/dnsdist/2.1.4/BUILD.md) and [package SHA-256 values](manifests/dnsdist/2.1.4/SHA256SUMS). The DEV-validated candidate is now available as a public pre-release. Production configuration validation and migration remain pending. The 2.1.3 stable release is unchanged.
+**[Read the B14/B15 validation, compatibility limits and build provenance](DNSDIST-B14-B15-VALIDATION.md).** See [build instructions](build/dnsdist/2.1.4/BUILD.md) and [package SHA-256 values](manifests/dnsdist/2.1.4/SHA256SUMS). The DEV-validated candidate is available as a public pre-release and was subsequently installed in production on 2026-12-11. The production persistent configuration check and core plain-DNS operational checks passed. The 2.1.3 stable release is unchanged.
 
 ## Public pre-release — dnsdist 2.1.4 RC1
 
@@ -58,7 +58,9 @@ Published **2026-12-10 23:00:50 UTC (2026-12-11 01:00:50 EET)**. Seven uploaded 
 - [Publication record and all seven asset digests](manifests/dnsdist/2.1.4/rc1-publication.json)
 - [Current release and deployment state](manifests/dnsdist/2.1.4/release-state.json)
 
-**Pre-release only.** Production deployment has not been authorized or performed; DNSTAP and ENGINE are disabled in this build. The October 2.1.3 package remains the latest stable published release, and the November Poudriere build remains the documented production baseline.
+**Published as RC1; production core validated.** On 2026-12-11, the exact RC1 packages replaced the November Poudriere installation. The active configuration was preserved, dependency and listener checks passed, and plain DNS passed on the intended local paths. The verified rollback artifacts are retained privately. DNSTAP and ENGINE are disabled in this build. GitHub still lists the October 2.1.3 package as the latest stable published release.
+
+[Production migration, B16–B18 evidence, limitations and next-version plan](PRODUCTION-VALIDATION-2026-12.md). The current production configuration does not enable encrypted DNS frontends on the standard ports checked. A future Quiche-free profile will be evaluated if DoQ and DoH3 remain unnecessary; the current full build is unchanged.
 
 ## Previous release — dnsdist 2.1.2
 

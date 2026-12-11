@@ -28,33 +28,34 @@
       "version": "0.24.5_11"
     }
   },
-  "production_compatibility_status": "NOT_YET_VALIDATED",
-  "production_compatible": false,
+  "production_compatibility_status": "PERSISTENT_CONFIGURATION_AND_CORE_PLAIN_DNS_VALIDATED",
+  "production_compatible": true,
   "production_preflight": {
     "base_and_official_runtime_hashes_match": 98,
     "dnstap_hints": "comments and examples only; no match in active configuration in static scan",
-    "effective_config_test_pending": true,
+    "effective_config_test_pending": false,
     "engine_hints": 0,
     "local_package_checks_passed": 3,
     "package_version_origin_match": 17,
-    "production_upgrade_performed": false,
+    "production_upgrade_performed": true,
     "repository_label_exceptions": [
       "lmdb0",
       "re2",
       "tinycdb"
     ],
-    "repository_labels_match": 14
+    "repository_labels_match": 14,
+    "effective_config_test_scope": "B16-R2 exact persistent startup config only"
   },
-  "production_release_authorized": false,
+  "production_release_authorized": true,
   "providers": "on",
   "quiche_installed_on_dev": true,
   "quiche_probe_warning_lines": 36,
   "release_authorized": true,
   "runtime_files": 99,
   "source_stage": "B14R4AR1",
-  "stage": "B15_R5_RC1_PUBLISHED",
+  "stage": "B18_PRODUCTION_CORE_PASS",
   "target": "OPNsense 26.7.11 (amd64)",
-  "release_authorization_scope": "RC1 pre-release publication only; not production deployment or stable release",
+  "release_authorization_scope": "RC1 publication and completed operator-authorized target deployment; not stable publication or arbitrary target compatibility",
   "github_release": {
     "id": 477372371,
     "tag": "v2.1.4-opnsense-26.7.11-amd64-rc1",
@@ -75,5 +76,30 @@
     "legal_certification": false,
     "independent_binary_reproduction": false
   },
-  "next_stage": "B16_PRODUCTION_EFFECTIVE_CONFIG_VALIDATION"
+  "next_stage": "ADMINISTRATIVE_STABLE_RELEASE_REVIEW_OR_NEXT_UPSTREAM_VERSION",
+  "production_compatibility_scope": "Specific tested installation and persistent config, not full protocol or network-segment qualification",
+  "production_release_authorization_scope": "Completed operator-authorized migration on the tested target only",
+  "production_validation_record": "production-validation.json",
+  "production_validation_date": "2026-12-11",
+  "production_operational_status": "CORE_PASS",
+  "production_rollback_artifacts_verified": true,
+  "production_rollback_reinstall_rehearsed": false,
+  "production_rollback_needed": false,
+  "production_encrypted_frontend_activation": "NOT_PLANNED_CURRENT_CONFIGURATION",
+  "production_full_protocol_regression_complete": false,
+  "next_version_profile": {
+    "preferred_profile": "EVALUATE_QUICHE_FREE_BUILD",
+    "status": "PLANNED_NOT_IMPLEMENTED",
+    "condition": "DoQ and DoH3 remain unnecessary",
+    "meson_options": [
+      "-Ddns-over-quic=disabled",
+      "-Ddns-over-http3=disabled",
+      "-Dquiche=disabled"
+    ],
+    "ports_change": "Remove unconditional libquiche.so:net/quiche dependency from the selected profile, verify package metadata and runtime linkage.",
+    "retain_dot_doh2_if_desired": true,
+    "remove_installed_quiche_only_after_reverse_dependency_and_loader_checks": true,
+    "no_current_rebuild": true
+  },
+  "stable_promotion": "NOT_PERFORMED"
 }
